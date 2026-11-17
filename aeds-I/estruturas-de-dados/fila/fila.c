@@ -12,7 +12,7 @@ int filaEVazia(Fila fila) {
 
 void enfileiraItem(Item item, Fila *fila) { 
     fila->final->prox = (Apontador) malloc(sizeof(Celula));
-    fila->final = fila->final->prox;
+    fila->final = fila->final->prox; 
     fila->final->item = item;
     fila->final->prox = NULL;
 } 
