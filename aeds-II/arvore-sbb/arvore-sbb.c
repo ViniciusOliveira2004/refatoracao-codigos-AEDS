@@ -1,9 +1,5 @@
 #include "arvore-sbb.h"
 
-#define TRUE 1
-#define FALSE 0
-#define MAXIMO_ITEMS 10
-
 void esqEsq(Apontador *subArvore) {
   Apontador auxiliar;
   auxiliar = (*subArvore)->esq;
