@@ -1,0 +1,41 @@
+# Identificação do Projeto
+PROJECT_NAME           = "Refatoração de Códigos Legados — AEDS I e II"
+PROJECT_NUMBER         = "1.0"
+PROJECT_BRIEF          = "Implementações em C de algoritmos e estruturas de dados refatoradas"
+PROJECT_LOGO           =
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Portuguese
+
+# Entrada e Filtragem
+INPUT                  = aeds-I aeds-II README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h
+EXCLUDE                = build dist .git docs
+EXCLUDE_PATTERNS       = */docs/*
+EXCLUDE_SYMLINKS       = YES
+
+# Extração de Código
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+JAVADOC_AUTOBRIEF      = YES
+
+# Formatos de Saída
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+
+# Diagramas (requer Graphviz instalado; mude para NO se não usar)
+HAVE_DOT               = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+CALL_GRAPH             = NO
+CALLER_GRAPH           = NO
+
+# Avisos e Logs
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES

@@ -26,21 +26,21 @@ Indice hash(Chave chave, Pesos pesos) {
 }
 
 Apontador pesquisaChave(Chave chave, Pesos pesos, Hash tabela) { 
-    Apontador apontador; // Apontador de retorno aponta para o item anterior da lista
     Indice i = hash(chave, pesos);
     if (listaEVazia(tabela[i])) { 
         return NULL;  // Pesquisa sem sucesso
-    } else {
-        apontador = tabela[i].primeiro; 
-        while (apontador->prox->prox != NULL && strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
-            apontador = apontador->prox;
-        }
-        if (!strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
-            return apontador;
-        } else {
-            return NULL; // Pesquisa sem sucesso
-        }
+    } 
+    // Apontador de retorno aponta para o item anterior da lista
+    Apontador apontador = tabela[i].primeiro; 
+    while (apontador->prox->prox != NULL && strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
+        apontador = apontador->prox;
     }
+
+    if (!strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
+        return apontador;
+    }
+
+    return NULL; // Pesquisa sem sucesso
 }
 
 void insereItemLista(Item item, Lista *lista) { 
@@ -77,6 +77,7 @@ void retiraItemLista(Apontador anterior, Lista *lista, Item *item) {
 
 void retiraItem(Item item, Pesos pesos, Hash tabela){ 
     Apontador apontador = pesquisaChave(item.chave, pesos, tabela);
+
     if (apontador == NULL) {
         printf("Registro nao esta presente\n");
     } else {
@@ -117,7 +118,8 @@ void imprimeTabela(Hash tabela) {
 
 void lerPalavra(char *string, int tamanho) { 
     char caractere; 
-    int i, j = 0;
+    int j = 0;
+    
     fflush(stdin);
 
     while (((caractere = getchar()) != '\n') && j < tamanho - 1) {
@@ -129,7 +131,7 @@ void lerPalavra(char *string, int tamanho) {
         caractere = getchar();
     }
 
-    for (i= j - 1; (i >= 0 && string[i] == ' '); i--) { 
+    for(int i = j - 1; (i >= 0 && string[i] == ' '); i--) { 
         string[i] = '\0';
     }
 }
@@ -138,7 +140,6 @@ int main(int argc, char *argv[]) {
     Hash tabela;
     Item elemento;
     Pesos pesos;
-    Apontador apontador;
     inicializaHash(tabela);
     geraPesos(pesos);
 
@@ -152,30 +153,30 @@ int main(int argc, char *argv[]) {
     imprimeTabela(tabela);
 
     printf("Pesquisar :  ");
-    lerPalavra(elemento.chave,TAMANHO_CHAVE);
+    lerPalavra(elemento.chave, TAMANHO_CHAVE);
     while (strcmp(elemento.chave, "aaaaaa") != 0) { 
-        apontador = pesquisaChave(elemento.chave, pesos, tabela);
+        Apontador apontador = pesquisaChave(elemento.chave, pesos, tabela);
         if (apontador == NULL) { 
             printf("Pesquisa sem sucesso \n");
         } else {
             printf("Pesquisa com sucesso \n");
         }
         printf("Pesquisar :  ");
-        lerPalavra(elemento.chave,TAMANHO_CHAVE);
+        lerPalavra(elemento.chave, TAMANHO_CHAVE);
     }
 
     printf("Retirar seguintes chaves:\n");
-    lerPalavra(elemento.chave,TAMANHO_CHAVE);
+    lerPalavra(elemento.chave, TAMANHO_CHAVE);
     while (strcmp(elemento.chave, "aaaaaa") != 0) { 
         retiraItem(elemento, pesos, tabela);
-        lerPalavra(elemento.chave,TAMANHO_CHAVE);
+        lerPalavra(elemento.chave, TAMANHO_CHAVE);
     }
 
     printf("Tabela apos retiradas:\n");
     imprimeTabela(tabela);
 
     printf("Inserir de novo os elementos seguintes:\n");
-    lerPalavra(elemento.chave,TAMANHO_CHAVE);
+    lerPalavra(elemento.chave, TAMANHO_CHAVE);
     while (strcmp(elemento.chave, "aaaaaa") != 0) { 
         insereItem(elemento, pesos, tabela);
         lerPalavra(elemento.chave,TAMANHO_CHAVE);

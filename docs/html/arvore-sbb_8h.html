@@ -1,0 +1,855 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refatoração de Códigos Legados — AEDS I e II: Referência ao ficheiro aeds-II/arvore-sbb/arvore-sbb.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('arvore-sbb_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro arvore-sbb.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;sys/time.h&gt;</code><br />
+<code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para arvore-sbb.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="arvore-sbb_8h__incl.png" border="0" usemap="#aaeds-_i_i_2arvore-sbb_2arvore-sbb_8h" loading="lazy" alt=""/></div>
+<!-- MAP 0 -->
+</div>
+</div>
+<p><a href="arvore-sbb_8h_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:Registro" id="r_Registro"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_registro.html">Registro</a></td></tr>
+<tr class="memitem:No" id="r_No"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no.html">No</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:aa8cecfc5c5c054d2875c03e77b7be15d" id="r_aa8cecfc5c5c054d2875c03e77b7be15d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:aa93f0eb578d23995850d61f7d61c55c1" id="r_aa93f0eb578d23995850d61f7d61c55c1"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memitem:aa83f1c2d71a4e3377683090c95dd1e2c" id="r_aa83f1c2d71a4e3377683090c95dd1e2c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa83f1c2d71a4e3377683090c95dd1e2c">MAXIMO_ITEMS</a>&#160;&#160;&#160;10</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Definições de tipos</h2></td></tr>
+<tr class="memitem:af2f416bc72d1a9d26a9b7afee8312c77" id="r_af2f416bc72d1a9d26a9b7afee8312c77"><td class="memItemLeft">typedef struct Registro&#160;</td><td class="memItemRight"><a class="el" href="#af2f416bc72d1a9d26a9b7afee8312c77">Registro</a></td></tr>
+<tr class="memitem:ab3d730b1f2aaa7d4fabcf3443cf0f326" id="r_ab3d730b1f2aaa7d4fabcf3443cf0f326"><td class="memItemLeft">typedef struct <a class="el" href="struct_no.html">No</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab3d730b1f2aaa7d4fabcf3443cf0f326">Apontador</a></td></tr>
+<tr class="memitem:a4b43d871b3b95d055eb797c21c0f1a86" id="r_a4b43d871b3b95d055eb797c21c0f1a86"><td class="memItemLeft">typedef struct No&#160;</td><td class="memItemRight"><a class="el" href="#a4b43d871b3b95d055eb797c21c0f1a86">No</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:a9383e5933fe95b4a53766323dc2ec7ba" id="r_a9383e5933fe95b4a53766323dc2ec7ba"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a9383e5933fe95b4a53766323dc2ec7ba">Inclinacao</a> { <a class="el" href="#a9383e5933fe95b4a53766323dc2ec7baa2434cd8c1a594a4cdaa250f86639c600">Vertical</a>
+, <a class="el" href="#a9383e5933fe95b4a53766323dc2ec7baa7d5f78c516bedc0a066182a6fd606b8b">Horizontal</a>
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a75e4b904b68b83cc20ad73b098ac8878" id="r_a75e4b904b68b83cc20ad73b098ac8878"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a75e4b904b68b83cc20ad73b098ac8878">esqEsq</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore)</td></tr>
+<tr class="memdesc:a75e4b904b68b83cc20ad73b098ac8878"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotaciona a subárvore quando o caso é esquerda-esquerda.  <br /></td></tr>
+<tr class="memitem:a2ed5a7181344134342fd2faee1cb6c66" id="r_a2ed5a7181344134342fd2faee1cb6c66"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ed5a7181344134342fd2faee1cb6c66">esqDir</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore)</td></tr>
+<tr class="memdesc:a2ed5a7181344134342fd2faee1cb6c66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotaciona a subárvore quando o caso é esquerda-direita.  <br /></td></tr>
+<tr class="memitem:a0201d50238b534ce5a14ed697d3ed1db" id="r_a0201d50238b534ce5a14ed697d3ed1db"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0201d50238b534ce5a14ed697d3ed1db">dirDir</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore)</td></tr>
+<tr class="memdesc:a0201d50238b534ce5a14ed697d3ed1db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotaciona a subárvore quando o caso é direita-direita.  <br /></td></tr>
+<tr class="memitem:af7070a22db8dd1575dab04b28b3b744b" id="r_af7070a22db8dd1575dab04b28b3b744b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af7070a22db8dd1575dab04b28b3b744b">dirEsq</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore)</td></tr>
+<tr class="memdesc:af7070a22db8dd1575dab04b28b3b744b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotaciona a subárvore quando o caso é direita-esquerda.  <br /></td></tr>
+<tr class="memitem:ab5424a587aba21ab1c853b5b1192a21d" id="r_ab5424a587aba21ab1c853b5b1192a21d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab5424a587aba21ab1c853b5b1192a21d">insereRecursivo</a> (<a class="el" href="struct_registro.html">Registro</a> registro, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore, <a class="el" href="#a9383e5933fe95b4a53766323dc2ec7ba">Inclinacao</a> *inclinacao, short *fim)</td></tr>
+<tr class="memdesc:ab5424a587aba21ab1c853b5b1192a21d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere uma chave recursivamente na árvore SBB, reaplicando o equilíbrio quando necessário.  <br /></td></tr>
+<tr class="memitem:a78c160d51fee2dc349645f6fde037260" id="r_a78c160d51fee2dc349645f6fde037260"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a78c160d51fee2dc349645f6fde037260">insereRegistro</a> (<a class="el" href="struct_registro.html">Registro</a> registro, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore)</td></tr>
+<tr class="memdesc:a78c160d51fee2dc349645f6fde037260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encapsula a inserção recursiva e expõe uma interface simples para o restante do programa.  <br /></td></tr>
+<tr class="memitem:a9fe0235f12711d590302e40eb3183443" id="r_a9fe0235f12711d590302e40eb3183443"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9fe0235f12711d590302e40eb3183443">inicializaArvore</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore)</td></tr>
+<tr class="memdesc:a9fe0235f12711d590302e40eb3183443"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa a árvore como vazia.  <br /></td></tr>
+<tr class="memitem:ad0578de66314993632a3d663f4de26cd" id="r_ad0578de66314993632a3d663f4de26cd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad0578de66314993632a3d663f4de26cd">rebalanceiaEsquerda</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore, short *fim)</td></tr>
+<tr class="memdesc:ad0578de66314993632a3d663f4de26cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reequilibra a subárvore após uma remoção em um ramo esquerdo.  <br /></td></tr>
+<tr class="memitem:a6474091af800f3e1a21a89de82fb17c7" id="r_a6474091af800f3e1a21a89de82fb17c7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6474091af800f3e1a21a89de82fb17c7">rebalanceiaDireita</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvore, short *fim)</td></tr>
+<tr class="memdesc:a6474091af800f3e1a21a89de82fb17c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reequilibra a subárvore após uma remoção em um ramo direito.  <br /></td></tr>
+<tr class="memitem:ae4107537e12ff11c9d42ff01431bacef" id="r_ae4107537e12ff11c9d42ff01431bacef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae4107537e12ff11c9d42ff01431bacef">antecessor</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> noRemovido, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *subArvoreEsquerda, short *Fim)</td></tr>
+<tr class="memdesc:ae4107537e12ff11c9d42ff01431bacef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca o antecessor em ordem da subárvore esquerda para substituir o nó removido.  <br /></td></tr>
+<tr class="memitem:a4090d1f7263aba0f7787a3ac7fb84c10" id="r_a4090d1f7263aba0f7787a3ac7fb84c10"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4090d1f7263aba0f7787a3ac7fb84c10">retiraRecursivo</a> (<a class="el" href="struct_registro.html">Registro</a> registro, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore, short *fim)</td></tr>
+<tr class="memdesc:a4090d1f7263aba0f7787a3ac7fb84c10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove recursivamente uma chave da árvore, reaplicando o equilíbrio quando necessário.  <br /></td></tr>
+<tr class="memitem:a9c116038cac0b5afdf5d270394652c93" id="r_a9c116038cac0b5afdf5d270394652c93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c116038cac0b5afdf5d270394652c93">retiraRegistro</a> (<a class="el" href="struct_registro.html">Registro</a> registro, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore)</td></tr>
+<tr class="memdesc:a9c116038cac0b5afdf5d270394652c93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interface pública para remoção de uma chave da árvore SBB.  <br /></td></tr>
+<tr class="memitem:a8ca0eec2a4ee512e97ffa297969923c1" id="r_a8ca0eec2a4ee512e97ffa297969923c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8ca0eec2a4ee512e97ffa297969923c1">buscaRegistro</a> (<a class="el" href="struct_registro.html">Registro</a> *registro, <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *arvore)</td></tr>
+<tr class="memdesc:a8ca0eec2a4ee512e97ffa297969923c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pesquisa uma chave na árvore e retorna o registro correspondente.  <br /></td></tr>
+<tr class="memitem:a71e1fcaa4c1f5095bb66b7a260278a00" id="r_a71e1fcaa4c1f5095bb66b7a260278a00"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a71e1fcaa4c1f5095bb66b7a260278a00">verificaNivelFolhas</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> arvore, int nivel, int *nivelFolhas, short *primeiraFolha)</td></tr>
+<tr class="memdesc:a71e1fcaa4c1f5095bb66b7a260278a00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se todas as folhas da árvore possuem o mesmo nível.  <br /></td></tr>
+<tr class="memitem:a154c9651ee50811789a6c897f9a56424" id="r_a154c9651ee50811789a6c897f9a56424"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a154c9651ee50811789a6c897f9a56424">verificaOrdem</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> arvore, int *nivelFolhas, short *primeiraFolha)</td></tr>
+<tr class="memdesc:a154c9651ee50811789a6c897f9a56424"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica a ordem das chaves da árvore para garantir que ela continue sendo uma BST.  <br /></td></tr>
+<tr class="memitem:a1bf57472231ee77b9bedc19cab9e1974" id="r_a1bf57472231ee77b9bedc19cab9e1974"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1bf57472231ee77b9bedc19cab9e1974">validaArvore</a> (<a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> arvore)</td></tr>
+<tr class="memdesc:a1bf57472231ee77b9bedc19cab9e1974"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa a validação completa da árvore SBB.  <br /></td></tr>
+<tr class="memitem:a1080165e4582432d7bd6b28f5f3c5b57" id="r_a1080165e4582432d7bd6b28f5f3c5b57"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a1080165e4582432d7bd6b28f5f3c5b57">gerarNumeroAleatorio</a> ()</td></tr>
+<tr class="memdesc:a1080165e4582432d7bd6b28f5f3c5b57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gera um número aleatório entre 0 e 1.  <br /></td></tr>
+<tr class="memitem:a9cdbb9650318173367255eaabaec8646" id="r_a9cdbb9650318173367255eaabaec8646"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9cdbb9650318173367255eaabaec8646">gerarPermutacao</a> (int *vetor, int tamanho)</td></tr>
+<tr class="memdesc:a9cdbb9650318173367255eaabaec8646"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gera uma permutação aleatória do vetor.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentação das macros</h2>
+<a id="aa93f0eb578d23995850d61f7d61c55c1" name="aa93f0eb578d23995850d61f7d61c55c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa93f0eb578d23995850d61f7d61c55c1">&#9670;&#160;</a></span>FALSE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FALSE&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa83f1c2d71a4e3377683090c95dd1e2c" name="aa83f1c2d71a4e3377683090c95dd1e2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa83f1c2d71a4e3377683090c95dd1e2c">&#9670;&#160;</a></span>MAXIMO_ITEMS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MAXIMO_ITEMS&#160;&#160;&#160;10</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa8cecfc5c5c054d2875c03e77b7be15d" name="aa8cecfc5c5c054d2875c03e77b7be15d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8cecfc5c5c054d2875c03e77b7be15d">&#9670;&#160;</a></span>TRUE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TRUE&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Documentação dos tipos</h2>
+<a id="ab3d730b1f2aaa7d4fabcf3443cf0f326" name="ab3d730b1f2aaa7d4fabcf3443cf0f326"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3d730b1f2aaa7d4fabcf3443cf0f326">&#9670;&#160;</a></span>Apontador</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="struct_no.html">No</a>* <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b43d871b3b95d055eb797c21c0f1a86" name="a4b43d871b3b95d055eb797c21c0f1a86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b43d871b3b95d055eb797c21c0f1a86">&#9670;&#160;</a></span>No</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct No No</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af2f416bc72d1a9d26a9b7afee8312c77" name="af2f416bc72d1a9d26a9b7afee8312c77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2f416bc72d1a9d26a9b7afee8312c77">&#9670;&#160;</a></span>Registro</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct Registro Registro</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Documentação dos valores da enumeração</h2>
+<a id="a9383e5933fe95b4a53766323dc2ec7ba" name="a9383e5933fe95b4a53766323dc2ec7ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9383e5933fe95b4a53766323dc2ec7ba">&#9670;&#160;</a></span>Inclinacao</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a9383e5933fe95b4a53766323dc2ec7ba">Inclinacao</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumerações</th></tr><tr><td class="fieldname"><a id="a9383e5933fe95b4a53766323dc2ec7baa2434cd8c1a594a4cdaa250f86639c600" name="a9383e5933fe95b4a53766323dc2ec7baa2434cd8c1a594a4cdaa250f86639c600"></a>Vertical&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a9383e5933fe95b4a53766323dc2ec7baa7d5f78c516bedc0a066182a6fd606b8b" name="a9383e5933fe95b4a53766323dc2ec7baa7d5f78c516bedc0a066182a6fd606b8b"></a>Horizontal&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="ae4107537e12ff11c9d42ff01431bacef" name="ae4107537e12ff11c9d42ff01431bacef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4107537e12ff11c9d42ff01431bacef">&#9670;&#160;</a></span>antecessor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void antecessor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>          <td class="paramname"><span class="paramname"><em>noRemovido</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvoreEsquerda</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>Fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Busca o antecessor em ordem da subárvore esquerda para substituir o nó removido. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">noRemovido</td><td>Ponteiro para o nó que será substituído. </td></tr>
+    <tr><td class="paramname">subArvoreEsquerda</td><td>Ponteiro para a raiz da subárvore esquerda. </td></tr>
+    <tr><td class="paramname">Fim</td><td>Flag de controle da operação de remoção. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8ca0eec2a4ee512e97ffa297969923c1" name="a8ca0eec2a4ee512e97ffa297969923c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ca0eec2a4ee512e97ffa297969923c1">&#9670;&#160;</a></span>buscaRegistro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void buscaRegistro </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_registro.html">Registro</a> *</td>          <td class="paramname"><span class="paramname"><em>registro</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pesquisa uma chave na árvore e retorna o registro correspondente. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">registro</td><td>Ponteiro para o registro a ser localizado. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0201d50238b534ce5a14ed697d3ed1db" name="a0201d50238b534ce5a14ed697d3ed1db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0201d50238b534ce5a14ed697d3ed1db">&#9670;&#160;</a></span>dirDir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dirDir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rotaciona a subárvore quando o caso é direita-direita. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore desbalanceada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af7070a22db8dd1575dab04b28b3b744b" name="af7070a22db8dd1575dab04b28b3b744b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7070a22db8dd1575dab04b28b3b744b">&#9670;&#160;</a></span>dirEsq()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dirEsq </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rotaciona a subárvore quando o caso é direita-esquerda. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore desbalanceada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2ed5a7181344134342fd2faee1cb6c66" name="a2ed5a7181344134342fd2faee1cb6c66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ed5a7181344134342fd2faee1cb6c66">&#9670;&#160;</a></span>esqDir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void esqDir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rotaciona a subárvore quando o caso é esquerda-direita. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore desbalanceada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a75e4b904b68b83cc20ad73b098ac8878" name="a75e4b904b68b83cc20ad73b098ac8878"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75e4b904b68b83cc20ad73b098ac8878">&#9670;&#160;</a></span>esqEsq()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void esqEsq </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rotaciona a subárvore quando o caso é esquerda-esquerda. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore desbalanceada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1080165e4582432d7bd6b28f5f3c5b57" name="a1080165e4582432d7bd6b28f5f3c5b57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1080165e4582432d7bd6b28f5f3c5b57">&#9670;&#160;</a></span>gerarNumeroAleatorio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double gerarNumeroAleatorio </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gera um número aleatório entre 0 e 1. </p>
+<dl class="section return"><dt>Retorna</dt><dd>Um número aleatório do tipo double </dd></dl>
+
+</div>
+</div>
+<a id="a9cdbb9650318173367255eaabaec8646" name="a9cdbb9650318173367255eaabaec8646"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cdbb9650318173367255eaabaec8646">&#9670;&#160;</a></span>gerarPermutacao()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gerarPermutacao </td>
+          <td>(</td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>vetor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>tamanho</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gera uma permutação aleatória do vetor. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vetor</td><td>O vetor a ser permutado </td></tr>
+    <tr><td class="paramname">tamanho</td><td>O número de elementos no vetor </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9fe0235f12711d590302e40eb3183443" name="a9fe0235f12711d590302e40eb3183443"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fe0235f12711d590302e40eb3183443">&#9670;&#160;</a></span>inicializaArvore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void inicializaArvore </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa a árvore como vazia. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab5424a587aba21ab1c853b5b1192a21d" name="ab5424a587aba21ab1c853b5b1192a21d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5424a587aba21ab1c853b5b1192a21d">&#9670;&#160;</a></span>insereRecursivo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insereRecursivo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_registro.html">Registro</a></td>          <td class="paramname"><span class="paramname"><em>registro</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a9383e5933fe95b4a53766323dc2ec7ba">Inclinacao</a> *</td>          <td class="paramname"><span class="paramname"><em>inclinacao</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere uma chave recursivamente na árvore SBB, reaplicando o equilíbrio quando necessário. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">registro</td><td><a class="el" href="struct_registro.html">Registro</a> a ser inserido. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+    <tr><td class="paramname">inclinacao</td><td>Indicador da inclinação atual da subárvore. </td></tr>
+    <tr><td class="paramname">fim</td><td>Flag que indica se a inserção terminou ou se a árvore foi reequilibrada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a78c160d51fee2dc349645f6fde037260" name="a78c160d51fee2dc349645f6fde037260"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78c160d51fee2dc349645f6fde037260">&#9670;&#160;</a></span>insereRegistro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insereRegistro </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_registro.html">Registro</a></td>          <td class="paramname"><span class="paramname"><em>registro</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Encapsula a inserção recursiva e expõe uma interface simples para o restante do programa. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">registro</td><td><a class="el" href="struct_registro.html">Registro</a> a ser inserido. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6474091af800f3e1a21a89de82fb17c7" name="a6474091af800f3e1a21a89de82fb17c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6474091af800f3e1a21a89de82fb17c7">&#9670;&#160;</a></span>rebalanceiaDireita()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rebalanceiaDireita </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reequilibra a subárvore após uma remoção em um ramo direito. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore afetada. </td></tr>
+    <tr><td class="paramname">fim</td><td>Flag de controle da remoção. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad0578de66314993632a3d663f4de26cd" name="ad0578de66314993632a3d663f4de26cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0578de66314993632a3d663f4de26cd">&#9670;&#160;</a></span>rebalanceiaEsquerda()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rebalanceiaEsquerda </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>subArvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reequilibra a subárvore após uma remoção em um ramo esquerdo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">subArvore</td><td>Ponteiro para a raiz da subárvore afetada. </td></tr>
+    <tr><td class="paramname">fim</td><td>Flag de controle da remoção. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4090d1f7263aba0f7787a3ac7fb84c10" name="a4090d1f7263aba0f7787a3ac7fb84c10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4090d1f7263aba0f7787a3ac7fb84c10">&#9670;&#160;</a></span>retiraRecursivo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void retiraRecursivo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_registro.html">Registro</a></td>          <td class="paramname"><span class="paramname"><em>registro</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove recursivamente uma chave da árvore, reaplicando o equilíbrio quando necessário. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">registro</td><td><a class="el" href="struct_registro.html">Registro</a> a ser removido. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+    <tr><td class="paramname">fim</td><td>Flag de controle da remoção. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9c116038cac0b5afdf5d270394652c93" name="a9c116038cac0b5afdf5d270394652c93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c116038cac0b5afdf5d270394652c93">&#9670;&#160;</a></span>retiraRegistro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void retiraRegistro </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_registro.html">Registro</a></td>          <td class="paramname"><span class="paramname"><em>registro</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Interface pública para remoção de uma chave da árvore SBB. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">registro</td><td><a class="el" href="struct_registro.html">Registro</a> a ser removido. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1bf57472231ee77b9bedc19cab9e1974" name="a1bf57472231ee77b9bedc19cab9e1974"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bf57472231ee77b9bedc19cab9e1974">&#9670;&#160;</a></span>validaArvore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void validaArvore </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>          <td class="paramname"><span class="paramname"><em>arvore</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executa a validação completa da árvore SBB. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a71e1fcaa4c1f5095bb66b7a260278a00" name="a71e1fcaa4c1f5095bb66b7a260278a00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71e1fcaa4c1f5095bb66b7a260278a00">&#9670;&#160;</a></span>verificaNivelFolhas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void verificaNivelFolhas </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nivel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>nivelFolhas</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>primeiraFolha</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se todas as folhas da árvore possuem o mesmo nível. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+    <tr><td class="paramname">nivel</td><td>Nível atual da chamada recursiva. </td></tr>
+    <tr><td class="paramname">nivelFolhas</td><td>Ponteiro para o nível da primeira folha encontrada. </td></tr>
+    <tr><td class="paramname">primeiraFolha</td><td>Flag que indica se a primeira folha ainda não foi registrada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a154c9651ee50811789a6c897f9a56424" name="a154c9651ee50811789a6c897f9a56424"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a154c9651ee50811789a6c897f9a56424">&#9670;&#160;</a></span>verificaOrdem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void verificaOrdem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>nivelFolhas</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">short *</td>          <td class="paramname"><span class="paramname"><em>primeiraFolha</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica a ordem das chaves da árvore para garantir que ela continue sendo uma BST. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">arvore</td><td>Ponteiro para a raiz da árvore. </td></tr>
+    <tr><td class="paramname">nivelFolhas</td><td>Ponteiro para o nível da folha mais profunda. </td></tr>
+    <tr><td class="paramname">primeiraFolha</td><td>Flag que indica se a primeira folha ainda não foi registrada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5789df7400f9f246d517be1ff7a9338f.html">aeds-II</a></li><li class="navelem"><a href="dir_6e20e8c3ff20c43b787581dd1d5f715d.html">arvore-sbb</a></li><li class="navelem"><a href="arvore-sbb_8h.html">arvore-sbb.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

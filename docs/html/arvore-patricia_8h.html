@@ -1,0 +1,562 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refatoração de Códigos Legados — AEDS I e II: Referência ao ficheiro aeds-II/arvore-patricia/arvore-patricia.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('arvore-patricia_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro arvore-patricia.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;sys/time.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para arvore-patricia.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="arvore-patricia_8h__incl.png" border="0" usemap="#aaeds-_i_i_2arvore-patricia_2arvore-patricia_8h" loading="lazy" alt=""/></div>
+<!-- MAP 0 -->
+</div>
+</div>
+<p><a href="arvore-patricia_8h_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:No" id="r_No"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no.html">No</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:a22f47c9777e91691805f88d93903813b" id="r_a22f47c9777e91691805f88d93903813b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a22f47c9777e91691805f88d93903813b">ARVORE_PATRICIA_H</a></td></tr>
+<tr class="memitem:a8872a96e1b10a8782a2366346d6f21aa" id="r_a8872a96e1b10a8782a2366346d6f21aa"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8872a96e1b10a8782a2366346d6f21aa">TAMANHO_CHAVE</a>&#160;&#160;&#160;8</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Definições de tipos</h2></td></tr>
+<tr class="memitem:a00e7fb41920fc70c6bba62a4e2e419d0" id="r_a00e7fb41920fc70c6bba62a4e2e419d0"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a></td></tr>
+<tr class="memitem:ac0e0d62f23dd162adbfa44d03e707951" id="r_ac0e0d62f23dd162adbfa44d03e707951"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ac0e0d62f23dd162adbfa44d03e707951">Indice</a></td></tr>
+<tr class="memitem:ae4900936241e03a5d53012c23c821192" id="r_ae4900936241e03a5d53012c23c821192"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a></td></tr>
+<tr class="memitem:acc381b441fcfb3f2075cd9322dfd44b9" id="r_acc381b441fcfb3f2075cd9322dfd44b9"><td class="memItemLeft">typedef struct <a class="el" href="struct_no.html">No</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acc381b441fcfb3f2075cd9322dfd44b9">Arvore</a></td></tr>
+<tr class="memitem:a4b43d871b3b95d055eb797c21c0f1a86" id="r_a4b43d871b3b95d055eb797c21c0f1a86"><td class="memItemLeft">typedef struct No&#160;</td><td class="memItemRight"><a class="el" href="#a4b43d871b3b95d055eb797c21c0f1a86">No</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:adbc6fd1c40bcc87f0ffb9a41a4a4155a" id="r_adbc6fd1c40bcc87f0ffb9a41a4a4155a"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#adbc6fd1c40bcc87f0ffb9a41a4a4155a">Tipo</a> { <a class="el" href="#adbc6fd1c40bcc87f0ffb9a41a4a4155aade17d6f4f93a67ddf5fcadfeb0d08416">Interno</a>
+, <a class="el" href="#adbc6fd1c40bcc87f0ffb9a41a4a4155aaf971cdeaead3f545725087ce0fc41637">Externo</a>
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:af0c4745ca29993ed46606c2be0174f8d" id="r_af0c4745ca29993ed46606c2be0174f8d"><td class="memItemLeft"><a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a>&#160;</td><td class="memItemRight"><a class="el" href="#af0c4745ca29993ed46606c2be0174f8d">coletaBit</a> (<a class="el" href="heap-sort_8h.html#ad9bbaff2178120a65587b15dcb81b212">Indice</a> i, <a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave)</td></tr>
+<tr class="memdesc:af0c4745ca29993ed46606c2be0174f8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retorna o i-ésimo bit da chave <span class="tt">chave</span> a partir da esquerda.  <br /></td></tr>
+<tr class="memitem:aabadd729f244c6749c802b7d2f4c0fda" id="r_aabadd729f244c6749c802b7d2f4c0fda"><td class="memItemLeft">short&#160;</td><td class="memItemRight"><a class="el" href="#aabadd729f244c6749c802b7d2f4c0fda">noEExterno</a> (<a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> no)</td></tr>
+<tr class="memdesc:aabadd729f244c6749c802b7d2f4c0fda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se um nó é externo.  <br /></td></tr>
+<tr class="memitem:a7c915d49ec4e9499bb9262b5aa767490" id="r_a7c915d49ec4e9499bb9262b5aa767490"><td class="memItemLeft"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c915d49ec4e9499bb9262b5aa767490">criaNoInterno</a> (int indice, <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *esq, <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *dir)</td></tr>
+<tr class="memdesc:a7c915d49ec4e9499bb9262b5aa767490"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um nó interno, alocando memória para ele e preenchendo seus campos.  <br /></td></tr>
+<tr class="memitem:a178839c65872959e93b2640e7a80c3be" id="r_a178839c65872959e93b2640e7a80c3be"><td class="memItemLeft"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a>&#160;</td><td class="memItemRight"><a class="el" href="#a178839c65872959e93b2640e7a80c3be">criaNoExterno</a> (<a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave)</td></tr>
+<tr class="memdesc:a178839c65872959e93b2640e7a80c3be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um nó externo, alocando memória para ele e preenchendo seus campos.  <br /></td></tr>
+<tr class="memitem:ad95c0609f746f7d4d38a7ca2fa9f7127" id="r_ad95c0609f746f7d4d38a7ca2fa9f7127"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad95c0609f746f7d4d38a7ca2fa9f7127">pesquisaChave</a> (<a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave, <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> arvore)</td></tr>
+<tr class="memdesc:ad95c0609f746f7d4d38a7ca2fa9f7127"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se uma chave existe na árvore, e exibe o resultado no terminal.  <br /></td></tr>
+<tr class="memitem:ad7b45635b6bf61a1475afe9d2d77d39c" id="r_ad7b45635b6bf61a1475afe9d2d77d39c"><td class="memItemLeft"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad7b45635b6bf61a1475afe9d2d77d39c">insereChaveEntre</a> (<a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave, <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *arvore, int indice)</td></tr>
+<tr class="memdesc:ad7b45635b6bf61a1475afe9d2d77d39c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Função auxiliar para inserir uma chave na árvore, criando nós internos e externos conforme necessário.  <br /></td></tr>
+<tr class="memitem:a480db1830a87dba4f42b8935fa0a00a6" id="r_a480db1830a87dba4f42b8935fa0a00a6"><td class="memItemLeft"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a>&#160;</td><td class="memItemRight"><a class="el" href="#a480db1830a87dba4f42b8935fa0a00a6">insereChave</a> (<a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave, <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *arvore)</td></tr>
+<tr class="memdesc:a480db1830a87dba4f42b8935fa0a00a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere uma chave na árvore, criando nós internos e externos conforme necessário.  <br /></td></tr>
+<tr class="memitem:ae99f840706336becbc501637276277fd" id="r_ae99f840706336becbc501637276277fd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae99f840706336becbc501637276277fd">embaralhaVetor</a> (<a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> vetor[], int min, int max)</td></tr>
+<tr class="memdesc:ae99f840706336becbc501637276277fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Embaralha um vetor de chaves, gerando uma permutação aleatória dos elementos.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentação das macros</h2>
+<a id="a22f47c9777e91691805f88d93903813b" name="a22f47c9777e91691805f88d93903813b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22f47c9777e91691805f88d93903813b">&#9670;&#160;</a></span>ARVORE_PATRICIA_H</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ARVORE_PATRICIA_H</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8872a96e1b10a8782a2366346d6f21aa" name="a8872a96e1b10a8782a2366346d6f21aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8872a96e1b10a8782a2366346d6f21aa">&#9670;&#160;</a></span>TAMANHO_CHAVE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TAMANHO_CHAVE&#160;&#160;&#160;8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Documentação dos tipos</h2>
+<a id="acc381b441fcfb3f2075cd9322dfd44b9" name="acc381b441fcfb3f2075cd9322dfd44b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc381b441fcfb3f2075cd9322dfd44b9">&#9670;&#160;</a></span>Arvore</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="struct_no.html">No</a>* <a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae4900936241e03a5d53012c23c821192" name="ae4900936241e03a5d53012c23c821192"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4900936241e03a5d53012c23c821192">&#9670;&#160;</a></span>Bit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef unsigned char <a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a00e7fb41920fc70c6bba62a4e2e419d0" name="a00e7fb41920fc70c6bba62a4e2e419d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00e7fb41920fc70c6bba62a4e2e419d0">&#9670;&#160;</a></span>Chave</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef unsigned char <a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac0e0d62f23dd162adbfa44d03e707951" name="ac0e0d62f23dd162adbfa44d03e707951"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0e0d62f23dd162adbfa44d03e707951">&#9670;&#160;</a></span>Indice</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef unsigned char <a class="el" href="heap-sort_8h.html#ad9bbaff2178120a65587b15dcb81b212">Indice</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b43d871b3b95d055eb797c21c0f1a86" name="a4b43d871b3b95d055eb797c21c0f1a86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b43d871b3b95d055eb797c21c0f1a86">&#9670;&#160;</a></span>No</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct No No</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Documentação dos valores da enumeração</h2>
+<a id="adbc6fd1c40bcc87f0ffb9a41a4a4155a" name="adbc6fd1c40bcc87f0ffb9a41a4a4155a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbc6fd1c40bcc87f0ffb9a41a4a4155a">&#9670;&#160;</a></span>Tipo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#adbc6fd1c40bcc87f0ffb9a41a4a4155a">Tipo</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumerações</th></tr><tr><td class="fieldname"><a id="adbc6fd1c40bcc87f0ffb9a41a4a4155aade17d6f4f93a67ddf5fcadfeb0d08416" name="adbc6fd1c40bcc87f0ffb9a41a4a4155aade17d6f4f93a67ddf5fcadfeb0d08416"></a>Interno&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="adbc6fd1c40bcc87f0ffb9a41a4a4155aaf971cdeaead3f545725087ce0fc41637" name="adbc6fd1c40bcc87f0ffb9a41a4a4155aaf971cdeaead3f545725087ce0fc41637"></a>Externo&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="af0c4745ca29993ed46606c2be0174f8d" name="af0c4745ca29993ed46606c2be0174f8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0c4745ca29993ed46606c2be0174f8d">&#9670;&#160;</a></span>coletaBit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a> coletaBit </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#ad9bbaff2178120a65587b15dcb81b212">Indice</a></td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>chave</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retorna o i-ésimo bit da chave <span class="tt">chave</span> a partir da esquerda. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">i</td><td>Índice do bit que será retornado </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> onde seja coletado o bit de número <span class="tt">i</span> </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Retorna o bit <span class="tt">i</span> da chave <span class="tt">chave</span> </dd></dl>
+
+</div>
+</div>
+<a id="a178839c65872959e93b2640e7a80c3be" name="a178839c65872959e93b2640e7a80c3be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a178839c65872959e93b2640e7a80c3be">&#9670;&#160;</a></span>criaNoExterno()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> criaNoExterno </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>chave</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um nó externo, alocando memória para ele e preenchendo seus campos. </p>
+<p><br  />
+ </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será armazenada no nó. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Um ponteiro para o nó externo recém-criado. </dd></dl>
+
+</div>
+</div>
+<a id="a7c915d49ec4e9499bb9262b5aa767490" name="a7c915d49ec4e9499bb9262b5aa767490"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c915d49ec4e9499bb9262b5aa767490">&#9670;&#160;</a></span>criaNoInterno()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> criaNoInterno </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>indice</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *</td>          <td class="paramname"><span class="paramname"><em>esq</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um nó interno, alocando memória para ele e preenchendo seus campos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">indice</td><td>O índice do bit que será usado para a decisão no nó interno. </td></tr>
+    <tr><td class="paramname">esq</td><td>Um ponteiro para a subárvore esquerda do nó interno. </td></tr>
+    <tr><td class="paramname">dir</td><td>Um ponteiro para a subárvore direita do nó interno. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Um ponteiro para o nó interno recém-criado. </dd></dl>
+
+</div>
+</div>
+<a id="ae99f840706336becbc501637276277fd" name="ae99f840706336becbc501637276277fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae99f840706336becbc501637276277fd">&#9670;&#160;</a></span>embaralhaVetor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void embaralhaVetor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>vetor</em></span>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Embaralha um vetor de chaves, gerando uma permutação aleatória dos elementos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vetor</td><td><a class="el" href="heap-sort_8h.html#ad0a0cd38aedcfc39c97ad0a33434407a">Vetor</a> de chaves que será embaralhado. </td></tr>
+    <tr><td class="paramname">min</td><td>índice mínimo do intervalo de caracteres. </td></tr>
+    <tr><td class="paramname">max</td><td>Índice máximo do intervalo de caracteres. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a480db1830a87dba4f42b8935fa0a00a6" name="a480db1830a87dba4f42b8935fa0a00a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a480db1830a87dba4f42b8935fa0a00a6">&#9670;&#160;</a></span>insereChave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> insereChave </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>chave</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere uma chave na árvore, criando nós internos e externos conforme necessário. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será inserida. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Árvore onde a chave será inserida. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Um ponteiro para a árvore atualizada após a inserção da chave. </dd></dl>
+
+</div>
+</div>
+<a id="ad7b45635b6bf61a1475afe9d2d77d39c" name="ad7b45635b6bf61a1475afe9d2d77d39c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7b45635b6bf61a1475afe9d2d77d39c">&#9670;&#160;</a></span>insereChaveEntre()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> insereChaveEntre </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>chave</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a> *</td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>indice</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Função auxiliar para inserir uma chave na árvore, criando nós internos e externos conforme necessário. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será inserida. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Árvore onde a chave será inserida. </td></tr>
+    <tr><td class="paramname">indice</td><td>Índice do bit que será usado para a decisão no nó interno. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Um ponteiro para a árvore atualizada após a inserção da chave. </dd></dl>
+
+</div>
+</div>
+<a id="aabadd729f244c6749c802b7d2f4c0fda" name="aabadd729f244c6749c802b7d2f4c0fda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabadd729f244c6749c802b7d2f4c0fda">&#9670;&#160;</a></span>noEExterno()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">short noEExterno </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a></td>          <td class="paramname"><span class="paramname"><em>no</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se um nó é externo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">no</td><td>Nó que será verificado </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se o nó for externo, e 0 se for interno </dd></dl>
+
+</div>
+</div>
+<a id="ad95c0609f746f7d4d38a7ca2fa9f7127" name="ad95c0609f746f7d4d38a7ca2fa9f7127"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad95c0609f746f7d4d38a7ca2fa9f7127">&#9670;&#160;</a></span>pesquisaChave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pesquisaChave </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td>          <td class="paramname"><span class="paramname"><em>chave</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334">Arvore</a></td>          <td class="paramname"><span class="paramname"><em>arvore</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se uma chave existe na árvore, e exibe o resultado no terminal. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será pesquisada. </td></tr>
+    <tr><td class="paramname">arvore</td><td>Árvore onde a chave será pesquisada. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5789df7400f9f246d517be1ff7a9338f.html">aeds-II</a></li><li class="navelem"><a href="dir_87745ccd01078d1762e1a488d4911f1f.html">arvore-patricia</a></li><li class="navelem"><a href="arvore-patricia_8h.html">arvore-patricia.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refatoração de Códigos Legados — AEDS I e II: Código-Fonte de aeds-I/estruturas-de-dados/lista-encadeada/lista-encadeada.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('lista-encadeada_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">lista-encadeada.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="lista-encadeada_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &lt;sys/time.h&gt;</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;stdio.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#ifndef LISTA_ENCADEADA_H</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#define LISTA_ENCADEADA_H</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#aa83f1c2d71a4e3377683090c95dd1e2c">    8</a></span><span class="preprocessor">#define MAXIMO_ITEMS 10 </span><span class="comment">// Define o número máximo de itens que serão inseridos na lista encadeada</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// Tipo de dado para a chave</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">typedef</span> <span class="keywordtype">int</span> <a class="code hl_typedef" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Estrutura de um item da lista encadeada</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  <a class="code hl_typedef" href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a> chave;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>} <a class="code hl_struct" href="struct_item.html">Item</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">// Ponteiro para uma célula da lista encadeada</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#a477a3732d98fdd79420cce7c73a78945">   19</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_celula.html">Celula</a> *<a class="code hl_typedef" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">// Estrutura de uma célula da lista encadeada</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_celula.html">Celula</a> {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <a class="code hl_struct" href="struct_item.html">Item</a> <a class="code hl_variable" href="struct_celula.html#a5618392ee7c559cefde966b01a3a475f">item</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <a class="code hl_typedef" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> <a class="code hl_variable" href="struct_celula.html#a5465c1a186ec7b875a7e0e60fdf12821">prox</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#a75d68084b7d7b8955a9679a9799a951b">   25</a></span>} <a class="code hl_struct" href="struct_celula.html">Celula</a>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">// Estrutura de uma lista encadeada, contendo ponteiros para o primeiro e último elementos</span></div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="};">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="struct_lista.html">   28</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="struct_lista.html#aca58b706110fba677f7f03fb71abb0d6">   29</a></span>  <a class="code hl_typedef" href="hash_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> <a class="code hl_variable" href="struct_lista.html#aca58b706110fba677f7f03fb71abb0d6">primeiro</a>, <a class="code hl_variable" href="struct_lista.html#ab4b38aaa8e4f83b63d6583d0a2a6c05c">ultimo</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>} <a class="code hl_struct" href="struct_lista.html">Lista</a>;</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#a120ae07256ccf4f3826fb869a6943357">   34</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="lista-encadeada_8h.html#a120ae07256ccf4f3826fb869a6943357">inicializaListaVazia</a>(<a class="code hl_struct" href="struct_lista.html">Lista</a> *lista);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#a6096880156297132f9b53b310cb05db3">   39</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="lista-encadeada_8h.html#a6096880156297132f9b53b310cb05db3">listaEVazia</a>(<a class="code hl_struct" href="struct_lista.html">Lista</a> lista);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#ac9af1eb81be250b7a3e7eccdc5360ffc">   44</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="lista-encadeada_8h.html#ac9af1eb81be250b7a3e7eccdc5360ffc">insereItem</a>(<a class="code hl_struct" href="struct_item.html">Item</a> item, <a class="code hl_struct" href="struct_lista.html">Lista</a> *lista);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#ada9d01b6fd25237c57c83cd8214ed014">   51</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="lista-encadeada_8h.html#ada9d01b6fd25237c57c83cd8214ed014">retiraItem</a>(<a class="code hl_typedef" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> anterior, <a class="code hl_struct" href="struct_lista.html">Lista</a> *lista, <a class="code hl_struct" href="struct_item.html">Item</a> *item);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="lista-encadeada_8h.html#a34ea8947f5be9c618a32e2e0b6c7ce6f">   55</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="lista-encadeada_8h.html#a34ea8947f5be9c618a32e2e0b6c7ce6f">imprimeLista</a>(<a class="code hl_struct" href="struct_lista.html">Lista</a> lista);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="afila_8h_html_a477a3732d98fdd79420cce7c73a78945"><div class="ttname"><a href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></div><div class="ttdeci">struct Celula * Apontador</div><div class="ttdef"><b>Definição</b> fila.h:11</div></div>
+<div class="ttc" id="ahash_8h_html_a477a3732d98fdd79420cce7c73a78945"><div class="ttname"><a href="hash_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></div><div class="ttdeci">struct Celula * Apontador</div><div class="ttdef"><b>Definição</b> hash.h:23</div></div>
+<div class="ttc" id="aheap-sort_8h_html_a5ce18a0ebe8f09601974fbd3f41250ca"><div class="ttname"><a href="heap-sort_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></div><div class="ttdeci">long Chave</div><div class="ttdef"><b>Definição</b> heap-sort.h:10</div></div>
+<div class="ttc" id="alista-encadeada_8h_html_a120ae07256ccf4f3826fb869a6943357"><div class="ttname"><a href="lista-encadeada_8h.html#a120ae07256ccf4f3826fb869a6943357">inicializaListaVazia</a></div><div class="ttdeci">void inicializaListaVazia(Lista *lista)</div><div class="ttdoc">Inicializa a lista encadeada como vazia, alocando memória para o primeiro nó e configurando os pontei...</div></div>
+<div class="ttc" id="alista-encadeada_8h_html_a34ea8947f5be9c618a32e2e0b6c7ce6f"><div class="ttname"><a href="lista-encadeada_8h.html#a34ea8947f5be9c618a32e2e0b6c7ce6f">imprimeLista</a></div><div class="ttdeci">void imprimeLista(Lista lista)</div><div class="ttdoc">Imprime os elementos da lista.</div></div>
+<div class="ttc" id="alista-encadeada_8h_html_a6096880156297132f9b53b310cb05db3"><div class="ttname"><a href="lista-encadeada_8h.html#a6096880156297132f9b53b310cb05db3">listaEVazia</a></div><div class="ttdeci">int listaEVazia(Lista lista)</div><div class="ttdoc">Verifica se a lista está vazia.</div></div>
+<div class="ttc" id="alista-encadeada_8h_html_ac9af1eb81be250b7a3e7eccdc5360ffc"><div class="ttname"><a href="lista-encadeada_8h.html#ac9af1eb81be250b7a3e7eccdc5360ffc">insereItem</a></div><div class="ttdeci">void insereItem(Item item, Lista *lista)</div><div class="ttdoc">Insere um item no final da lista.</div></div>
+<div class="ttc" id="alista-encadeada_8h_html_ada9d01b6fd25237c57c83cd8214ed014"><div class="ttname"><a href="lista-encadeada_8h.html#ada9d01b6fd25237c57c83cd8214ed014">retiraItem</a></div><div class="ttdeci">void retiraItem(Apontador anterior, Lista *lista, Item *item)</div><div class="ttdoc">Retira um item da lista lista, removendo o elemento seguinte ao apontado por anterior e atualizando o...</div></div>
+<div class="ttc" id="astruct_celula_html"><div class="ttname"><a href="struct_celula.html">Celula</a></div><div class="ttdef"><b>Definição</b> fila.h:22</div></div>
+<div class="ttc" id="astruct_celula_html_a5465c1a186ec7b875a7e0e60fdf12821"><div class="ttname"><a href="struct_celula.html#a5465c1a186ec7b875a7e0e60fdf12821">Celula::prox</a></div><div class="ttdeci">Apontador prox</div><div class="ttdef"><b>Definição</b> fila.h:24</div></div>
+<div class="ttc" id="astruct_celula_html_a5618392ee7c559cefde966b01a3a475f"><div class="ttname"><a href="struct_celula.html#a5618392ee7c559cefde966b01a3a475f">Celula::item</a></div><div class="ttdeci">Item item</div><div class="ttdef"><b>Definição</b> fila.h:23</div></div>
+<div class="ttc" id="astruct_item_html"><div class="ttname"><a href="struct_item.html">Item</a></div><div class="ttdef"><b>Definição</b> heap-sort.h:13</div></div>
+<div class="ttc" id="astruct_lista_html"><div class="ttname"><a href="struct_lista.html">Lista</a></div><div class="ttdef"><b>Definição</b> lista-encadeada.h:28</div></div>
+<div class="ttc" id="astruct_lista_html_ab4b38aaa8e4f83b63d6583d0a2a6c05c"><div class="ttname"><a href="struct_lista.html#ab4b38aaa8e4f83b63d6583d0a2a6c05c">Lista::ultimo</a></div><div class="ttdeci">Apontador ultimo</div><div class="ttdef"><b>Definição</b> lista-encadeada.h:29</div></div>
+<div class="ttc" id="astruct_lista_html_aca58b706110fba677f7f03fb71abb0d6"><div class="ttname"><a href="struct_lista.html#aca58b706110fba677f7f03fb71abb0d6">Lista::primeiro</a></div><div class="ttdeci">Apontador primeiro</div><div class="ttdef"><b>Definição</b> lista-encadeada.h:29</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_76fd78158aaf5d54dae9d6e6723f3300.html">aeds-I</a></li><li class="navelem"><a href="dir_6d385a4165bea3ae1b68c4090a02dc23.html">estruturas-de-dados</a></li><li class="navelem"><a href="dir_a4aba4efc3e04c6afaf7bb7d448c64f9.html">lista-encadeada</a></li><li class="navelem"><a href="lista-encadeada_8h.html">lista-encadeada.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

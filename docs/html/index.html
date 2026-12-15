@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refatoração de Códigos Legados — AEDS I e II: Refatoração de Códigos Legados — AEDS I e II</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Refatoração de Códigos Legados — AEDS I e II </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p>Este repositório reúne implementações em linguagem <b>C</b> refatoradas de algoritmos e estruturas de dados clássicos extraídos da obra <em>Projeto de Algoritmos com Implementações em Pascal e C</em>, de Nivio Ziviani (2011), amplamente utilizada nas disciplinas de <b>Algoritmos e Estruturas de Dados (AEDS) I e II</b>.</p>
+<p>O projeto é fruto de uma pesquisa desenvolvida na <b>Universidade Federal de Viçosa — Campus Florestal (UFV - CAF)</b>, com o objetivo de aprimorar a legibilidade, a manutenibilidade e a compreensão pedagógica dos códigos-fonte originais para estudantes de graduação em Computação.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Sobre o Projeto</h1>
+<p>As implementações originais dos livros-texto frequentemente apresentam <em>code smells</em>, como identificadores pouco descritivos, ausência de modularização por meio de arquivos de cabeçalho e falta de padronização visual, que dificultam o aprendizado e o reuso em trabalhos práticos.</p>
+<p>Para solucionar esses gargalos sem alterar o comportamento observável dos algoritmos, os códigos foram submetidos a um processo rigoroso de engenharia de software baseado em:</p>
+<ol type="1">
+<li><b>Catálogo de Refatorações de Martin Fowler (2018):</b> Aplicação sistemática de técnicas como <em>Renomear Variável</em>, <em>Mudar Declaração de Função</em>, <em>Deslocar Instruções</em>, <em>Substituir Condicional Aninhada por Cláusulas de Guarda</em>, <em>Extrair Função</em> e <em>Remover Código Morto</em>.</li>
+<li><b>Encapsulamento com Tipos Abstratos de Dados (TADs):</b> Separação das definições de estruturas e protótipos de funções em arquivos de cabeçalho (<span class="tt">.h</span>), seguindo o padrão de desenvolvimento em C (Kernighan &amp; Ritchie).</li>
+<li><b>Guia de Estilo Padronizado:</b><ul>
+<li>Formatação estrutural no padrão <b>1TBS</b> (<em>One True Brace Style</em>).</li>
+<li>Convenções de nomenclatura: <span class="tt">camelCase</span> para variáveis e funções, <span class="tt">PascalCase</span> para estruturas e tipos definidos, e <span class="tt">UPPER_SNAKE_CASE</span> para constantes e escopo global.</li>
+</ul>
+</li>
+<li><b>Documentação Estruturada (Doxygen):</b> Inclusão de comentários padronizados nos arquivos <span class="tt">.h</span> descrevendo o propósito de cada TAD, função, parâmetros (<span class="tt">@param</span>) e retornos.</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Como o Projeto está Disponibilizado</h1>
+<p>O repositório está organizado de acordo com a divisão das disciplinas (<b>AEDS I</b> e <b>AEDS II</b>) e por categorias de algoritmos. Cada implementação possui sua própria pasta contendo o arquivo de implementação (<span class="tt">.c</span>) e seu respectivo arquivo de cabeçalho (<span class="tt">.h</span>).</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Algoritmos Contemplados (12 Implementações)</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadLeft">Disciplina  </th><th class="markdownTableHeadLeft">Categoria  </th><th class="markdownTableHeadLeft">Algoritmo / Estrutura de Dados  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft"><b>AEDS I</b>  </td><td class="markdownTableBodyLeft">Estruturas de Dados  </td><td class="markdownTableBodyLeft"><a class="el" href="struct_pilha.html">Pilha</a>, <a class="el" href="struct_fila.html">Fila</a>, <a class="el" href="struct_lista.html">Lista</a> Encadeada  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyLeft"><b>AEDS I</b>  </td><td class="markdownTableBodyLeft">Algoritmos de Ordenação  </td><td class="markdownTableBodyLeft">Selection Sort, Insertion Sort, Shell Sort, Quick Sort, Heap Sort  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft"><b>AEDS II</b>  </td><td class="markdownTableBodyLeft">Pesquisa em Memória Primária  </td><td class="markdownTableBodyLeft">Árvore Binária, Árvore Patrícia, Árvore SBB, Tabela <a class="el" href="hash_8h.html#ab8a0b581004616328ca01fefbac9cfee">Hash</a>  </td></tr>
+</table>
+<blockquote class="doxtable">
+<p><b>Nota sobre os Algoritmos de Ordenação:</b> Diferente da obra original (onde os métodos de ordenação compartilhavam um único arquivo), neste repositório cada algoritmo foi isolado em seu próprio diretório, acompanhado de suas estruturas de dados e função <span class="tt">main</span> para testes independentes. </p>
+</blockquote>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Como Compilar e Executar</h1>
+<p>Para compilar qualquer um dos algoritmos disponíveis, basta navegar até a pasta desejada e utilizar um compilador C padrão (como o <span class="tt">gcc</span>). Exemplo com a Tabela <a class="el" href="hash_8h.html#ab8a0b581004616328ca01fefbac9cfee">Hash</a>: </p><div class="fragment"><div class="line">cd aeds-II/hash</div>
+<div class="line">gcc hash.c -o hash</div>
+<div class="line">./hash</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Referências Principais</h1>
+<ul>
+<li><b>FOWLER, M.</b> <em>Refactoring: Improving the Design of Existing Code</em>. 2. ed. Boston: Addison-Wesley Professional, 2018.</li>
+<li><b>ZIVIANI, N.</b> <em>Projeto de Algoritmos: Com Implementações em Pascal e C</em>. 3. ed. São Paulo: Cengage Learning, 2011.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Autor</h1>
+<ul>
+<li><b>Vinicius Oliveira</b> — Universidade Federal de Viçosa - Campus Florestal (UFV - CAF) <br  />
+ Contato: <span class="tt">vinicius.oliveira3@ufv.br</span> </li>
+</ul>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
