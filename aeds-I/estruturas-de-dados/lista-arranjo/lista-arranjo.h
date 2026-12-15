@@ -5,8 +5,6 @@
 #ifndef LISTA_ARRANJO_H
 #define LISTA_ARRANJO_H
 
-#define INICIO_ARRANJO 1 // Define o índice inicial do arranjo
-
 #define MAX_TAM 1000 // Define o tamanho máximo do arranjo
 
 // Tipo de dado para a chave
