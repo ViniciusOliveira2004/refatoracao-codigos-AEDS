@@ -1,19 +1,12 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/time.h>
+#include "../../item.h"
 
 #ifndef PILHA_H
 #define PILHA_H
 
 #define MAXIMO 10 // Número máximo de items a serem incluídos na pilha
-
-// Tipo de dadoS para a chave
-typedef int Chave; 
-
-// Estrutura de um item da pilha
-typedef struct {
-  Chave chave;
-} Item;
 
 // Ponteiro para uma célula da PILHA
 typedef struct Celula *Apontador;

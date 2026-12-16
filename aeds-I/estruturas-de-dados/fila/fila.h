@@ -1,6 +1,7 @@
 #include <stdlib.h>
 #include <sys/time.h>
 #include <stdio.h>
+#include "../../item.h"
 
 #ifndef FILA_H
 #define FILA_H
@@ -9,14 +10,6 @@
 
 // Ponteiro para uma célula da fila
 typedef struct Celula *Apontador;
-
-// Tipo de dado para a chave
-typedef int Chave;
-
-// Estrutura de um item da fila
-typedef struct Item {
-  Chave chave;
-} Item;
 
 // Estrutura de uma célula da fila
 typedef struct Celula {

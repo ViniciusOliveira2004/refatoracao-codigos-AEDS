@@ -1,22 +1,15 @@
 #include <sys/time.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include "../../item.h"
 
 #ifndef LISTA_ARRANJO_H
 #define LISTA_ARRANJO_H
 
 #define MAX_TAM 1000 // Define o tamanho máximo do arranjo
 
-// Tipo de dado para a chave
-typedef int Chave; 
-
 // Tipo de dado para o índice do arranjo
 typedef int Apontador; 
-
-// Estrutura de um item do arranjo, contendo uma chave
-typedef struct { 
-  Chave chave;
-} Item; 
 
 // Estrutura de dados da lista, contendo um arranjo de itens e os índices do primeiro e último elementos
 typedef struct {

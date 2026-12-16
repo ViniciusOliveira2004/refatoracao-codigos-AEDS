@@ -1,19 +1,12 @@
 #include <sys/time.h>
 #include <stdlib.h>
 #include <stdio.h>
+#include "../../item.h"
 
 #ifndef LISTA_ENCADEADA_H
 #define LISTA_ENCADEADA_H
 
 #define MAXIMO_ITEMS 10 // Define o número máximo de itens que serão inseridos na lista encadeada
-
-// Tipo de dado para a chave
-typedef int Chave;
-
-// Estrutura de um item da lista encadeada
-typedef struct {
-  Chave chave;
-} Item;
 
 // Ponteiro para uma célula da lista encadeada
 typedef struct Celula *Apontador;

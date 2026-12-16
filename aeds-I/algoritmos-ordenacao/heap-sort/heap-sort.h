@@ -1,18 +1,11 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include "../../item.h"
 
 #ifndef SELECT_SORT_H
 #define SELECT_SORT_H
 
 #define TAMANHO_VETOR 20 // Tamanho do vetor a ser ordenado
-
-// Tipo de dados para a chave
-typedef long Chave;
-
-// Tipo de dados para um item do vetor
-typedef struct Item {
-  Chave chave;
-} Item;
 
 // Tipo de dados para um indice do vetor
 typedef int Indice;
