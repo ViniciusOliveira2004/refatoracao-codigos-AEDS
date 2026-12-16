@@ -15,16 +15,16 @@ typedef unsigned int Pesos[TAMANHO_CHAVE][TAMANHO_ALFABETO]; // Tipo de dado par
 typedef unsigned int Indice; // Tipo de dado para o índice da tabela hash
 
 // Tipo de dado para o índice da tabela hash
-typedef struct Item {
+typedef struct Registro {
   Chave chave;
-} Item;
+} Registro;
 
 // Estrutura de uma célula da lista encadeada
 typedef struct Celula* Apontador;
 
 // Estrutura de uma célula da lista encadeada
 typedef struct Celula {
-  Item item;
+  Registro registro;
   Apontador prox;
 } Celula;
 
@@ -67,26 +67,26 @@ Apontador pesquisaChave(Chave chave, Pesos pesos, Hash tabela);
  * e atualizando o ponteiro do último elemento.
  * @param item Item que será adicionado
  * @param lista Lista à qual o item será adicionado */
-void insereItemLista(Item item, Lista *lista);
+void insereItemLista(Registro item, Lista *lista);
 
 /** Insere um item na tabela hash.
  * @param item Item a ser inserido
  * @param pesos Tabela de pesos
  * @param tabela Tabela hash */
-void insereItem(Item item, Pesos pesos, Hash tabela);
+void insereItem(Registro item, Pesos pesos, Hash tabela);
 
 /** Retira um item da lista `lista`, removendo o elemento seguinte ao apontado por `anterior` e 
  * atualizando os ponteiros da lista.
  * @param anterior Ponteiro para o nó anterior ao que será removido
  * @param lista Lista da qual o item será retirado
  * @param item Ponteiro para onde o item removido será copiado */
-void retiraItemLista(Apontador anterior, Lista *lista, Item *item);
+void retiraItemLista(Apontador anterior, Lista *lista, Registro *item);
 
 /** Retira um item da tabela hash.
  * @param item Item a ser retirado
  * @param pesos Tabela de pesos
  * @param tabela Tabela hash */
-void retiraItem(Item item, Pesos pesos, Hash tabela);
+void retiraItem(Registro item, Pesos pesos, Hash tabela);
 
 /** Gera uma tabela de valores aleatórios chamada `pesos`, que será usada pela função de hash `hash()` 
  * para calcular em qual posição da tabela cada chave deve entrar. 

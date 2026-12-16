@@ -32,33 +32,33 @@ Apontador pesquisaChave(Chave chave, Pesos pesos, Hash tabela) {
     } 
     // Apontador de retorno aponta para o item anterior da lista
     Apontador apontador = tabela[i].primeiro; 
-    while (apontador->prox->prox != NULL && strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
+    while (apontador->prox->prox != NULL && strncmp(chave, apontador->prox->registro.chave, sizeof(Chave))) {
         apontador = apontador->prox;
     }
 
-    if (!strncmp(chave, apontador->prox->item.chave, sizeof(Chave))) {
+    if (!strncmp(chave, apontador->prox->registro.chave, sizeof(Chave))) {
         return apontador;
     }
 
     return NULL; // Pesquisa sem sucesso
 }
 
-void insereItemLista(Item item, Lista *lista) { 
+void insereItemLista(Registro registro, Lista *lista) { 
     lista->ultimo->prox = (Celula *)malloc(sizeof(Celula));
     lista->ultimo = lista->ultimo->prox; 
-    lista->ultimo->item = item;
+    lista->ultimo->registro = registro;
     lista->ultimo->prox = NULL;
 }  
 
-void insereItem(Item item, Pesos pesos, Hash tabela) { 
-    if (pesquisaChave(item.chave, pesos, tabela) == NULL) {
-        insereItemLista(item, &tabela[hash(item.chave, pesos)]);
+void insereItem(Registro registro, Pesos pesos, Hash tabela) { 
+    if (pesquisaChave(registro.chave, pesos, tabela) == NULL) {
+        insereItemLista(registro, &tabela[hash(registro.chave, pesos)]);
     } else {
         printf("Registro ja esta presente\n");
     }
 } 
 
-void retiraItemLista(Apontador anterior, Lista *lista, Item *item) {
+void retiraItemLista(Apontador anterior, Lista *lista, Registro *registro) {
     if (listaEVazia(*lista) || anterior == NULL || anterior->prox == NULL) { 
         printf(" Erro: Lista vazia ou posicao nao existe\n");
         return;
@@ -67,7 +67,7 @@ void retiraItemLista(Apontador anterior, Lista *lista, Item *item) {
     Apontador noRemovido; // Ponteiro para o nó que será removido
     
     noRemovido = anterior->prox; 
-    *item = noRemovido->item; 
+    *registro = noRemovido->registro; 
     anterior->prox = noRemovido->prox;
     if (anterior->prox == NULL) {
         lista->ultimo = anterior;
@@ -75,13 +75,13 @@ void retiraItemLista(Apontador anterior, Lista *lista, Item *item) {
     free(noRemovido);
 }
 
-void retiraItem(Item item, Pesos pesos, Hash tabela){ 
-    Apontador apontador = pesquisaChave(item.chave, pesos, tabela);
+void retiraItem(Registro registro, Pesos pesos, Hash tabela){ 
+    Apontador apontador = pesquisaChave(registro.chave, pesos, tabela);
 
     if (apontador == NULL) {
         printf("Registro nao esta presente\n");
     } else {
-        retiraItemLista(apontador, &tabela[hash(item.chave, pesos)], &item);
+        retiraItemLista(apontador, &tabela[hash(registro.chave, pesos)], &registro);
     }
 }
 
@@ -101,7 +101,7 @@ void geraPesos(Pesos pesos) {
 void imprimeLista(Lista lista) { 
     Apontador auxiliar = lista.primeiro->prox;
     while (auxiliar != NULL) { 
-        printf("%.*s ", TAMANHO_CHAVE, auxiliar->item.chave);
+        printf("%.*s ", TAMANHO_CHAVE, auxiliar->registro.chave);
         auxiliar = auxiliar->prox;
     }
 }
@@ -138,48 +138,48 @@ void lerPalavra(char *string, int tamanho) {
 
 int main(int argc, char *argv[]) {
     Hash tabela;
-    Item elemento;
+    Registro registro;
     Pesos pesos;
     inicializaHash(tabela);
     geraPesos(pesos);
 
-    lerPalavra(elemento.chave, TAMANHO_CHAVE);
-    while (strcmp(elemento.chave, "aaaaaa") != 0) { 
-        insereItem(elemento, pesos, tabela);
-        lerPalavra(elemento.chave,TAMANHO_CHAVE);
+    lerPalavra(registro.chave, TAMANHO_CHAVE);
+    while (strcmp(registro.chave, "aaaaaa") != 0) { 
+        insereItem(registro, pesos, tabela);
+        lerPalavra(registro.chave,TAMANHO_CHAVE);
     }
 
     printf("Tabela apos insercao:\n");
     imprimeTabela(tabela);
 
     printf("Pesquisar :  ");
-    lerPalavra(elemento.chave, TAMANHO_CHAVE);
-    while (strcmp(elemento.chave, "aaaaaa") != 0) { 
-        Apontador apontador = pesquisaChave(elemento.chave, pesos, tabela);
+    lerPalavra(registro.chave, TAMANHO_CHAVE);
+    while (strcmp(registro.chave, "aaaaaa") != 0) { 
+        Apontador apontador = pesquisaChave(registro.chave, pesos, tabela);
         if (apontador == NULL) { 
             printf("Pesquisa sem sucesso \n");
         } else {
             printf("Pesquisa com sucesso \n");
         }
         printf("Pesquisar :  ");
-        lerPalavra(elemento.chave, TAMANHO_CHAVE);
+        lerPalavra(registro.chave, TAMANHO_CHAVE);
     }
 
     printf("Retirar seguintes chaves:\n");
-    lerPalavra(elemento.chave, TAMANHO_CHAVE);
-    while (strcmp(elemento.chave, "aaaaaa") != 0) { 
-        retiraItem(elemento, pesos, tabela);
-        lerPalavra(elemento.chave, TAMANHO_CHAVE);
+    lerPalavra(registro.chave, TAMANHO_CHAVE);
+    while (strcmp(registro.chave, "aaaaaa") != 0) { 
+        retiraItem(registro, pesos, tabela);
+        lerPalavra(registro.chave, TAMANHO_CHAVE);
     }
 
     printf("Tabela apos retiradas:\n");
     imprimeTabela(tabela);
 
     printf("Inserir de novo os elementos seguintes:\n");
-    lerPalavra(elemento.chave, TAMANHO_CHAVE);
-    while (strcmp(elemento.chave, "aaaaaa") != 0) { 
-        insereItem(elemento, pesos, tabela);
-        lerPalavra(elemento.chave,TAMANHO_CHAVE);
+    lerPalavra(registro.chave, TAMANHO_CHAVE);
+    while (strcmp(registro.chave, "aaaaaa") != 0) { 
+        insereItem(registro, pesos, tabela);
+        lerPalavra(registro.chave,TAMANHO_CHAVE);
     }
 
     printf("Tabela apos novas insercoes:\n");
