@@ -1,13 +1,11 @@
 var arvore_binaria_8h =
 [
-    [ "Registro", "struct_registro.html", "struct_registro" ],
     [ "No", "struct_no.html", "struct_no" ],
+    [ "ARVORE_BINARIA_H", "arvore-binaria_8h.html#a7288c1990af753ce4cc4986691897d73", null ],
     [ "TAMANHO_VETOR", "arvore-binaria_8h.html#ade16fa5c488000640214b8d6cb625573", null ],
     [ "Apontador", "arvore-binaria_8h.html#ab3d730b1f2aaa7d4fabcf3443cf0f326", null ],
     [ "Arvore", "arvore-binaria_8h.html#a613004f6d260783d2b02e8b61e8a6334", null ],
-    [ "Chave", "arvore-binaria_8h.html#a5ce18a0ebe8f09601974fbd3f41250ca", null ],
     [ "No", "arvore-binaria_8h.html#a4b43d871b3b95d055eb797c21c0f1a86", null ],
-    [ "Registro", "arvore-binaria_8h.html#af2f416bc72d1a9d26a9b7afee8312c77", null ],
     [ "gerarNumeroAleatorio", "arvore-binaria_8h.html#a1080165e4582432d7bd6b28f5f3c5b57", null ],
     [ "gerarPermutacao", "arvore-binaria_8h.html#a3be7a18a4f99043953ceced930912a83", null ],
     [ "inicializaArvore", "arvore-binaria_8h.html#acebba5a4bbfe6de01a0e9f1c4fb84e0c", null ],

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Refatoração de Códigos Legados — AEDS I e II: Referência ao ficheiro aeds-II/arvore-binaria/arvore-binaria.h</title>
+<title>Refatoração de Códigos Legados - AEDS I e II: Referência ao ficheiro aeds-II/arvore-binaria/arvore-binaria.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   <div id="projectname">Refatoração de Códigos Legados - AEDS I e II<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
   </td>
@@ -115,6 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('arvore-binaria
 <div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &lt;sys/time.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="registro_8h_source.html">../registro.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Diagrama de dependências de inclusão para arvore-binaria.h:</div>
 <div class="dyncontent">
@@ -126,17 +127,15 @@ Diagrama de dependências de inclusão para arvore-binaria.h:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Estruturas de Dados</h2></td></tr>
-<tr class="memitem:Registro" id="r_Registro"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_registro.html">Registro</a></td></tr>
 <tr class="memitem:No" id="r_No"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no.html">No</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
+<tr class="memitem:a7288c1990af753ce4cc4986691897d73" id="r_a7288c1990af753ce4cc4986691897d73"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a7288c1990af753ce4cc4986691897d73">ARVORE_BINARIA_H</a></td></tr>
 <tr class="memitem:ade16fa5c488000640214b8d6cb625573" id="r_ade16fa5c488000640214b8d6cb625573"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ade16fa5c488000640214b8d6cb625573">TAMANHO_VETOR</a>&#160;&#160;&#160;10</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Definições de tipos</h2></td></tr>
-<tr class="memitem:a5ce18a0ebe8f09601974fbd3f41250ca" id="r_a5ce18a0ebe8f09601974fbd3f41250ca"><td class="memItemLeft">typedef long&#160;</td><td class="memItemRight"><a class="el" href="#a5ce18a0ebe8f09601974fbd3f41250ca">Chave</a></td></tr>
-<tr class="memitem:af2f416bc72d1a9d26a9b7afee8312c77" id="r_af2f416bc72d1a9d26a9b7afee8312c77"><td class="memItemLeft">typedef struct Registro&#160;</td><td class="memItemRight"><a class="el" href="#af2f416bc72d1a9d26a9b7afee8312c77">Registro</a></td></tr>
 <tr class="memitem:ab3d730b1f2aaa7d4fabcf3443cf0f326" id="r_ab3d730b1f2aaa7d4fabcf3443cf0f326"><td class="memItemLeft">typedef struct <a class="el" href="struct_no.html">No</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab3d730b1f2aaa7d4fabcf3443cf0f326">Apontador</a></td></tr>
 <tr class="memitem:a4b43d871b3b95d055eb797c21c0f1a86" id="r_a4b43d871b3b95d055eb797c21c0f1a86"><td class="memItemLeft">typedef struct No&#160;</td><td class="memItemRight"><a class="el" href="#a4b43d871b3b95d055eb797c21c0f1a86">No</a></td></tr>
 <tr class="memitem:a613004f6d260783d2b02e8b61e8a6334" id="r_a613004f6d260783d2b02e8b61e8a6334"><td class="memItemLeft">typedef <a class="el" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a>&#160;</td><td class="memItemRight"><a class="el" href="#a613004f6d260783d2b02e8b61e8a6334">Arvore</a></td></tr>
@@ -161,6 +160,20 @@ Funções</h2></td></tr>
 <tr class="memdesc:a3be7a18a4f99043953ceced930912a83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gera uma permutação aleatória do vetor.  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentação das macros</h2>
+<a id="a7288c1990af753ce4cc4986691897d73" name="a7288c1990af753ce4cc4986691897d73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7288c1990af753ce4cc4986691897d73">&#9670;&#160;</a></span>ARVORE_BINARIA_H</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ARVORE_BINARIA_H</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ade16fa5c488000640214b8d6cb625573" name="ade16fa5c488000640214b8d6cb625573"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ade16fa5c488000640214b8d6cb625573">&#9670;&#160;</a></span>TAMANHO_VETOR</h2>
 
@@ -204,20 +217,6 @@ Funções</h2></td></tr>
 
 </div>
 </div>
-<a id="a5ce18a0ebe8f09601974fbd3f41250ca" name="a5ce18a0ebe8f09601974fbd3f41250ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ce18a0ebe8f09601974fbd3f41250ca">&#9670;&#160;</a></span>Chave</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef long <a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a4b43d871b3b95d055eb797c21c0f1a86" name="a4b43d871b3b95d055eb797c21c0f1a86"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4b43d871b3b95d055eb797c21c0f1a86">&#9670;&#160;</a></span>No</h2>
 
@@ -226,20 +225,6 @@ Funções</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">typedef struct No No</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af2f416bc72d1a9d26a9b7afee8312c77" name="af2f416bc72d1a9d26a9b7afee8312c77"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2f416bc72d1a9d26a9b7afee8312c77">&#9670;&#160;</a></span>Registro</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct Registro Registro</td>
         </tr>
       </table>
 </div><div class="memdoc">

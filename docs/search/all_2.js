@@ -8,6 +8,6 @@ var searchData=
   ['arvore_2dbinaria_2eh_5',['arvore-binaria.h',['../arvore-binaria_8h.html',1,'']]],
   ['arvore_2dpatricia_2eh_6',['arvore-patricia.h',['../arvore-patricia_8h.html',1,'']]],
   ['arvore_2dsbb_2eh_7',['arvore-sbb.h',['../arvore-sbb_8h.html',1,'']]],
-  ['arvore_5fpatricia_5fh_8',['ARVORE_PATRICIA_H',['../arvore-patricia_8h.html#a22f47c9777e91691805f88d93903813b',1,'arvore-patricia.h']]],
+  ['arvore_5fbinaria_5fh_8',['ARVORE_BINARIA_H',['../arvore-binaria_8h.html#a7288c1990af753ce4cc4986691897d73',1,'arvore-binaria.h']]],
   ['autor_9',['Autor',['../index.html#autotoc_md6',1,'']]]
 ];

@@ -17,12 +17,15 @@ Para solucionar esses gargalos sem alterar o comportamento observável dos algor
 4. **Documentação Estruturada (Doxygen):** Inclusão de comentários padronizados nos arquivos `.h` descrevendo o propósito de cada TAD, função, parâmetros (`@param`) e retornos.
 
 ## Como o Projeto está Disponibilizado
-O repositório está organizado de acordo com a divisão das disciplinas (**AEDS I** e **AEDS II**) e por categorias de algoritmos. Cada implementação possui sua própria pasta contendo o arquivo de implementação (`.c`) e seu respectivo arquivo de cabeçalho (`.h`).
+O repositório está organizado conforme a divisão das disciplinas (**AEDS I** e **AEDS II**) e por categorias de algoritmos. Cada implementação possui sua própria pasta, contendo o arquivo de implementação (`.c`) e o respectivo arquivo de cabeçalho (`.h`).
 
-### Algoritmos Contemplados (12 Implementações)
+A documentação dos códigos, gerada via *Doxygen*, pode ser acessada pelo link: [Documentação do Projeto](https://viniciusoliveira2004.github.io/refatoracao-codigos-AEDS).
+
+
+### Algoritmos Contemplados (13 Implementações)
 | Disciplina | Categoria | Algoritmo / Estrutura de Dados |
 | :--- | :--- | :--- |
-| **AEDS I** | Estruturas de Dados | Pilha, Fila, Lista Encadeada |
+| **AEDS I** | Estruturas de Dados | Pilha, Fila, Lista Encadeada, Lista Arranjo |
 | **AEDS I** | Algoritmos de Ordenação | Selection Sort, Insertion Sort, Shell Sort, Quick Sort, Heap Sort |
 | **AEDS II** | Pesquisa em Memória Primária | Árvore Binária, Árvore Patrícia, Árvore SBB, Tabela Hash |
 

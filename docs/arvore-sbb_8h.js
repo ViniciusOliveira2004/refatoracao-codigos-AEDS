@@ -1,13 +1,11 @@
 var arvore_sbb_8h =
 [
-    [ "Registro", "struct_registro.html", "struct_registro" ],
     [ "No", "struct_no.html", "struct_no" ],
     [ "FALSE", "arvore-sbb_8h.html#aa93f0eb578d23995850d61f7d61c55c1", null ],
     [ "MAXIMO_ITEMS", "arvore-sbb_8h.html#aa83f1c2d71a4e3377683090c95dd1e2c", null ],
     [ "TRUE", "arvore-sbb_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d", null ],
     [ "Apontador", "arvore-sbb_8h.html#ab3d730b1f2aaa7d4fabcf3443cf0f326", null ],
     [ "No", "arvore-sbb_8h.html#a4b43d871b3b95d055eb797c21c0f1a86", null ],
-    [ "Registro", "arvore-sbb_8h.html#af2f416bc72d1a9d26a9b7afee8312c77", null ],
     [ "Inclinacao", "arvore-sbb_8h.html#a9383e5933fe95b4a53766323dc2ec7ba", [
       [ "Vertical", "arvore-sbb_8h.html#a9383e5933fe95b4a53766323dc2ec7baa2434cd8c1a594a4cdaa250f86639c600", null ],
       [ "Horizontal", "arvore-sbb_8h.html#a9383e5933fe95b4a53766323dc2ec7baa7d5f78c516bedc0a066182a6fd606b8b", null ]

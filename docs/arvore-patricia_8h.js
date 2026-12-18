@@ -1,11 +1,9 @@
 var arvore_patricia_8h =
 [
     [ "No", "struct_no.html", "struct_no" ],
-    [ "ARVORE_PATRICIA_H", "arvore-patricia_8h.html#a22f47c9777e91691805f88d93903813b", null ],
     [ "TAMANHO_CHAVE", "arvore-patricia_8h.html#a8872a96e1b10a8782a2366346d6f21aa", null ],
     [ "Arvore", "arvore-patricia_8h.html#acc381b441fcfb3f2075cd9322dfd44b9", null ],
     [ "Bit", "arvore-patricia_8h.html#ae4900936241e03a5d53012c23c821192", null ],
-    [ "Chave", "arvore-patricia_8h.html#a00e7fb41920fc70c6bba62a4e2e419d0", null ],
     [ "Indice", "arvore-patricia_8h.html#ac0e0d62f23dd162adbfa44d03e707951", null ],
     [ "No", "arvore-patricia_8h.html#a4b43d871b3b95d055eb797c21c0f1a86", null ],
     [ "Tipo", "arvore-patricia_8h.html#adbc6fd1c40bcc87f0ffb9a41a4a4155a", [

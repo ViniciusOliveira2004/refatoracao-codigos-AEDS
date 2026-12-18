@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Refatoração de Códigos Legados — AEDS I e II: Código-Fonte de aeds-II/hash/hash.h</title>
+<title>Refatoração de Códigos Legados - AEDS I e II: Código-Fonte de aeds-II/hash/hash.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   <div id="projectname">Refatoração de Códigos Legados - AEDS I e II<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
   </td>
@@ -134,16 +134,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('hash_8h_source
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="hash_8h.html#aed90c07d75808f9143398d6137ade14b">   20</a></span><span class="keyword">typedef</span> <span class="keywordtype">char</span> <a class="code hl_typedef" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a>[<a class="code hl_define" href="arvore-patricia_8h.html#a8872a96e1b10a8782a2366346d6f21aa">TAMANHO_CHAVE</a>]; </div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">// Tipo de dado para o índice da tabela hash</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_registro.html">Registro</a> {</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <a class="code hl_typedef" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> <a class="code hl_variable" href="struct_registro.html#a3f35c16c2fdddea81e6a254d5ed103f7">chave</a>;</div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="struct_registro.html">   23</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_registro.html">Registro</a> {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_registro.html#a3f35c16c2fdddea81e6a254d5ed103f7">   24</a></span>  <a class="code hl_typedef" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> <a class="code hl_variable" href="struct_registro.html#a3f35c16c2fdddea81e6a254d5ed103f7">chave</a>;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="hash_8h.html#af2f416bc72d1a9d26a9b7afee8312c77">   25</a></span>} <a class="code hl_struct" href="struct_registro.html">Registro</a>;</div>
+</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">// Estrutura de uma célula da lista encadeada</span></div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="hash_8h.html#a477a3732d98fdd79420cce7c73a78945">   28</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_celula.html">Celula</a>* <a class="code hl_typedef" href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a>;</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment">// Estrutura de uma célula da lista encadeada</span></div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_celula.html">Celula</a> {</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="struct_celula.html#a5873e6e962ad9e438378352efe703e58">   32</a></span>  <a class="code hl_struct" href="struct_registro.html">Registro</a> <a class="code hl_variable" href="struct_celula.html#a5873e6e962ad9e438378352efe703e58">registro</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="struct_celula.html#a5873e6e962ad9e438378352efe703e58">   32</a></span>  <a class="code hl_typedef" href="hash_8h.html#af2f416bc72d1a9d26a9b7afee8312c77">Registro</a> <a class="code hl_variable" href="struct_celula.html#a5873e6e962ad9e438378352efe703e58">registro</a>;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <a class="code hl_typedef" href="hash_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a> <a class="code hl_variable" href="struct_celula.html#a5465c1a186ec7b875a7e0e60fdf12821">prox</a>;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="hash_8h.html#a75d68084b7d7b8955a9679a9799a951b">   34</a></span>} <a class="code hl_struct" href="struct_celula.html">Celula</a>;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
@@ -183,7 +185,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('hash_8h_source
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
-<div class="ttc" id="aarvore-patricia_8h_html_a8872a96e1b10a8782a2366346d6f21aa"><div class="ttname"><a href="arvore-patricia_8h.html#a8872a96e1b10a8782a2366346d6f21aa">TAMANHO_CHAVE</a></div><div class="ttdeci">#define TAMANHO_CHAVE</div><div class="ttdef"><b>Definição</b> arvore-patricia.h:8</div></div>
+<div class="ttc" id="aarvore-patricia_8h_html_a8872a96e1b10a8782a2366346d6f21aa"><div class="ttname"><a href="arvore-patricia_8h.html#a8872a96e1b10a8782a2366346d6f21aa">TAMANHO_CHAVE</a></div><div class="ttdeci">#define TAMANHO_CHAVE</div><div class="ttdef"><b>Definição</b> arvore-patricia.h:9</div></div>
 <div class="ttc" id="aarvore-patricia_8h_html_ad95c0609f746f7d4d38a7ca2fa9f7127"><div class="ttname"><a href="arvore-patricia_8h.html#ad95c0609f746f7d4d38a7ca2fa9f7127">pesquisaChave</a></div><div class="ttdeci">void pesquisaChave(Chave chave, Arvore arvore)</div><div class="ttdoc">Verifica se uma chave existe na árvore, e exibe o resultado no terminal.</div></div>
 <div class="ttc" id="afila_8h_html_a477a3732d98fdd79420cce7c73a78945"><div class="ttname"><a href="fila_8h.html#a477a3732d98fdd79420cce7c73a78945">Apontador</a></div><div class="ttdeci">struct Celula * Apontador</div><div class="ttdef"><b>Definição</b> fila.h:12</div></div>
 <div class="ttc" id="ahash_8h_html_a2c62086050c0e7bd09ef03085889f1f3"><div class="ttname"><a href="hash_8h.html#a2c62086050c0e7bd09ef03085889f1f3">geraPesos</a></div><div class="ttdeci">void geraPesos(Pesos pesos)</div><div class="ttdoc">Gera uma tabela de valores aleatórios chamada pesos, que será usada pela função de hash hash() para c...</div></div>
@@ -198,6 +200,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('hash_8h_source
 <div class="ttc" id="ahash_8h_html_ad294824459cf75fc6cd3b0ca3b16bc21"><div class="ttname"><a href="hash_8h.html#ad294824459cf75fc6cd3b0ca3b16bc21">TAMANHO_HASH</a></div><div class="ttdeci">#define TAMANHO_HASH</div><div class="ttdef"><b>Definição</b> hash.h:9</div></div>
 <div class="ttc" id="ahash_8h_html_add127803045d3096dcaac22169731138"><div class="ttname"><a href="hash_8h.html#add127803045d3096dcaac22169731138">TAMANHO_ALFABETO</a></div><div class="ttdeci">#define TAMANHO_ALFABETO</div><div class="ttdef"><b>Definição</b> hash.h:11</div></div>
 <div class="ttc" id="ahash_8h_html_aef3a8f0f4a795b3d7c47f1e490d7be43"><div class="ttname"><a href="hash_8h.html#aef3a8f0f4a795b3d7c47f1e490d7be43">hash</a></div><div class="ttdeci">Indice hash(Chave chave, Pesos pesos)</div><div class="ttdoc">Calcula o índice da tabela hash para uma dada chave usando os pesos gerados.</div></div>
+<div class="ttc" id="ahash_8h_html_af2f416bc72d1a9d26a9b7afee8312c77"><div class="ttname"><a href="hash_8h.html#af2f416bc72d1a9d26a9b7afee8312c77">Registro</a></div><div class="ttdeci">struct Registro Registro</div></div>
 <div class="ttc" id="ahash_8h_html_af3f1d797c0411c9b41a9f345d660bba8"><div class="ttname"><a href="hash_8h.html#af3f1d797c0411c9b41a9f345d660bba8">retiraItemLista</a></div><div class="ttdeci">void retiraItemLista(Apontador anterior, Lista *lista, Registro *item)</div><div class="ttdoc">Retira um item da lista lista, removendo o elemento seguinte ao apontado por anterior e atualizando o...</div></div>
 <div class="ttc" id="aheap-sort_8h_html_ad9bbaff2178120a65587b15dcb81b212"><div class="ttname"><a href="heap-sort_8h.html#ad9bbaff2178120a65587b15dcb81b212">Indice</a></div><div class="ttdeci">int Indice</div><div class="ttdef"><b>Definição</b> heap-sort.h:11</div></div>
 <div class="ttc" id="aitem_8h_html_aba4c6b298134e172ceb38a33af84397f"><div class="ttname"><a href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a></div><div class="ttdeci">int Chave</div><div class="ttdef"><b>Definição</b> item.h:5</div></div>
@@ -211,8 +214,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('hash_8h_source
 <div class="ttc" id="astruct_lista_html"><div class="ttname"><a href="struct_lista.html">Lista</a></div><div class="ttdef"><b>Definição</b> lista-arranjo.h:15</div></div>
 <div class="ttc" id="astruct_lista_html_ab4b38aaa8e4f83b63d6583d0a2a6c05c"><div class="ttname"><a href="struct_lista.html#ab4b38aaa8e4f83b63d6583d0a2a6c05c">Lista::ultimo</a></div><div class="ttdeci">Apontador ultimo</div><div class="ttdef"><b>Definição</b> lista-arranjo.h:17</div></div>
 <div class="ttc" id="astruct_lista_html_aca58b706110fba677f7f03fb71abb0d6"><div class="ttname"><a href="struct_lista.html#aca58b706110fba677f7f03fb71abb0d6">Lista::primeiro</a></div><div class="ttdeci">Apontador primeiro</div><div class="ttdef"><b>Definição</b> lista-arranjo.h:17</div></div>
-<div class="ttc" id="astruct_registro_html"><div class="ttname"><a href="struct_registro.html">Registro</a></div><div class="ttdef"><b>Definição</b> arvore-binaria.h:14</div></div>
-<div class="ttc" id="astruct_registro_html_a3f35c16c2fdddea81e6a254d5ed103f7"><div class="ttname"><a href="struct_registro.html#a3f35c16c2fdddea81e6a254d5ed103f7">Registro::chave</a></div><div class="ttdeci">Chave chave</div><div class="ttdef"><b>Definição</b> arvore-binaria.h:15</div></div>
+<div class="ttc" id="astruct_registro_html"><div class="ttname"><a href="struct_registro.html">Registro</a></div><div class="ttdef"><b>Definição</b> hash.h:23</div></div>
+<div class="ttc" id="astruct_registro_html_a3f35c16c2fdddea81e6a254d5ed103f7"><div class="ttname"><a href="struct_registro.html#a3f35c16c2fdddea81e6a254d5ed103f7">Registro::chave</a></div><div class="ttdeci">Chave chave</div><div class="ttdef"><b>Definição</b> hash.h:24</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

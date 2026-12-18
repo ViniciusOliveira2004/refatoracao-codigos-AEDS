@@ -1,5 +1,5 @@
 # Identificação do Projeto
-PROJECT_NAME           = "Refatoração de Códigos Legados — AEDS I e II"
+PROJECT_NAME           = "Refatoração de Códigos Legados - AEDS I e II"
 PROJECT_NUMBER         = "1.0"
 PROJECT_BRIEF          = "Implementações em C de algoritmos e estruturas de dados refatoradas"
 PROJECT_LOGO           =

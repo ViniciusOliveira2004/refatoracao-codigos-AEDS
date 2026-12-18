@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Refatoração de Códigos Legados — AEDS I e II: Referência ao ficheiro aeds-II/arvore-patricia/arvore-patricia.h</title>
+<title>Refatoração de Códigos Legados - AEDS I e II: Referência ao ficheiro aeds-II/arvore-patricia/arvore-patricia.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   <div id="projectname">Refatoração de Códigos Legados - AEDS I e II<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
   </td>
@@ -115,6 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('arvore-patrici
 <div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 <code>#include &lt;sys/time.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="registro_8h_source.html">../registro.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Diagrama de dependências de inclusão para arvore-patricia.h:</div>
 <div class="dyncontent">
@@ -130,12 +131,10 @@ Estruturas de Dados</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:a22f47c9777e91691805f88d93903813b" id="r_a22f47c9777e91691805f88d93903813b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a22f47c9777e91691805f88d93903813b">ARVORE_PATRICIA_H</a></td></tr>
 <tr class="memitem:a8872a96e1b10a8782a2366346d6f21aa" id="r_a8872a96e1b10a8782a2366346d6f21aa"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8872a96e1b10a8782a2366346d6f21aa">TAMANHO_CHAVE</a>&#160;&#160;&#160;8</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Definições de tipos</h2></td></tr>
-<tr class="memitem:a00e7fb41920fc70c6bba62a4e2e419d0" id="r_a00e7fb41920fc70c6bba62a4e2e419d0"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a></td></tr>
 <tr class="memitem:ac0e0d62f23dd162adbfa44d03e707951" id="r_ac0e0d62f23dd162adbfa44d03e707951"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ac0e0d62f23dd162adbfa44d03e707951">Indice</a></td></tr>
 <tr class="memitem:ae4900936241e03a5d53012c23c821192" id="r_ae4900936241e03a5d53012c23c821192"><td class="memItemLeft">typedef unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a></td></tr>
 <tr class="memitem:acc381b441fcfb3f2075cd9322dfd44b9" id="r_acc381b441fcfb3f2075cd9322dfd44b9"><td class="memItemLeft">typedef struct <a class="el" href="struct_no.html">No</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acc381b441fcfb3f2075cd9322dfd44b9">Arvore</a></td></tr>
@@ -167,20 +166,6 @@ Funções</h2></td></tr>
 <tr class="memdesc:ae99f840706336becbc501637276277fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Embaralha um vetor de chaves, gerando uma permutação aleatória dos elementos.  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentação das macros</h2>
-<a id="a22f47c9777e91691805f88d93903813b" name="a22f47c9777e91691805f88d93903813b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a22f47c9777e91691805f88d93903813b">&#9670;&#160;</a></span>ARVORE_PATRICIA_H</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ARVORE_PATRICIA_H</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a8872a96e1b10a8782a2366346d6f21aa" name="a8872a96e1b10a8782a2366346d6f21aa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8872a96e1b10a8782a2366346d6f21aa">&#9670;&#160;</a></span>TAMANHO_CHAVE</h2>
 
@@ -218,20 +203,6 @@ Funções</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">typedef unsigned char <a class="el" href="#ae4900936241e03a5d53012c23c821192">Bit</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a00e7fb41920fc70c6bba62a4e2e419d0" name="a00e7fb41920fc70c6bba62a4e2e419d0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a00e7fb41920fc70c6bba62a4e2e419d0">&#9670;&#160;</a></span>Chave</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef unsigned char <a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -309,7 +280,7 @@ Funções</h2></td></tr>
 <dl class="params"><dt>Parâmetros</dt><dd>
   <table class="params">
     <tr><td class="paramname">i</td><td>Índice do bit que será retornado </td></tr>
-    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> onde seja coletado o bit de número <span class="tt">i</span> </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> onde seja coletado o bit de número <span class="tt">i</span> </td></tr>
   </table>
   </dd>
 </dl>
@@ -336,7 +307,7 @@ Funções</h2></td></tr>
 <p><br  />
  </p><dl class="params"><dt>Parâmetros</dt><dd>
   <table class="params">
-    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será armazenada no nó. </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> que será armazenada no nó. </td></tr>
   </table>
   </dd>
 </dl>
@@ -439,7 +410,7 @@ Funções</h2></td></tr>
 <p>Insere uma chave na árvore, criando nós internos e externos conforme necessário. </p>
 <dl class="params"><dt>Parâmetros</dt><dd>
   <table class="params">
-    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será inserida. </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> que será inserida. </td></tr>
     <tr><td class="paramname">arvore</td><td>Árvore onde a chave será inserida. </td></tr>
   </table>
   </dd>
@@ -475,7 +446,7 @@ Funções</h2></td></tr>
 <p>Função auxiliar para inserir uma chave na árvore, criando nós internos e externos conforme necessário. </p>
 <dl class="params"><dt>Parâmetros</dt><dd>
   <table class="params">
-    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será inserida. </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> que será inserida. </td></tr>
     <tr><td class="paramname">arvore</td><td>Árvore onde a chave será inserida. </td></tr>
     <tr><td class="paramname">indice</td><td>Índice do bit que será usado para a decisão no nó interno. </td></tr>
   </table>
@@ -533,7 +504,7 @@ Funções</h2></td></tr>
 <p>Verifica se uma chave existe na árvore, e exibe o resultado no terminal. </p>
 <dl class="params"><dt>Parâmetros</dt><dd>
   <table class="params">
-    <tr><td class="paramname">chave</td><td><a class="el" href="#a00e7fb41920fc70c6bba62a4e2e419d0">Chave</a> que será pesquisada. </td></tr>
+    <tr><td class="paramname">chave</td><td><a class="el" href="item_8h.html#aba4c6b298134e172ceb38a33af84397f">Chave</a> que será pesquisada. </td></tr>
     <tr><td class="paramname">arvore</td><td>Árvore onde a chave será pesquisada. </td></tr>
   </table>
   </dd>

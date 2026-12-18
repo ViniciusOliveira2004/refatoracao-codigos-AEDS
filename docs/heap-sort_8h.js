@@ -1,6 +1,6 @@
 var heap_sort_8h =
 [
-    [ "SELECT_SORT_H", "heap-sort_8h.html#aa78f22f8738a0c7f640b2333026ba40b", null ],
+    [ "HEAP_SORT_H", "heap-sort_8h.html#aa1bef1c998a7aeb3f29584316e2eb6c0", null ],
     [ "TAMANHO_VETOR", "heap-sort_8h.html#ade16fa5c488000640214b8d6cb625573", null ],
     [ "Indice", "heap-sort_8h.html#ad9bbaff2178120a65587b15dcb81b212", null ],
     [ "Vetor", "heap-sort_8h.html#ad0a0cd38aedcfc39c97ad0a33434407a", null ],
