@@ -24,7 +24,7 @@ JAVADOC_AUTOBRIEF      = YES
 
 # Formatos de Saída
 GENERATE_HTML          = YES
-HTML_OUTPUT            = html
+HTML_OUTPUT            = .
 GENERATE_LATEX         = NO
 GENERATE_XML           = NO
 

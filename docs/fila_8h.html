@@ -1,0 +1,369 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refatoração de Códigos Legados — AEDS I e II: Referência ao ficheiro aeds-I/estruturas-de-dados/fila/fila.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Refatoração de Códigos Legados — AEDS I e II<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Implementações em C de algoritmos e estruturas de dados refatoradas</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('fila_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro fila.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;sys/time.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="item_8h_source.html">../../item.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para fila.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="fila_8h__incl.png" border="0" usemap="#aaeds-_i_2estruturas-de-dados_2fila_2fila_8h" loading="lazy" alt=""/></div>
+<!-- MAP 0 -->
+</div>
+</div>
+<p><a href="fila_8h_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:Celula" id="r_Celula"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_celula.html">Celula</a></td></tr>
+<tr class="memitem:Fila" id="r_Fila"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_fila.html">Fila</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:aaaee4501b1d80c4bca560954aa0f87b0" id="r_aaaee4501b1d80c4bca560954aa0f87b0"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aaaee4501b1d80c4bca560954aa0f87b0">MAXIMO</a>&#160;&#160;&#160;10</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Definições de tipos</h2></td></tr>
+<tr class="memitem:a477a3732d98fdd79420cce7c73a78945" id="r_a477a3732d98fdd79420cce7c73a78945"><td class="memItemLeft">typedef struct <a class="el" href="struct_celula.html">Celula</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td></tr>
+<tr class="memitem:a75d68084b7d7b8955a9679a9799a951b" id="r_a75d68084b7d7b8955a9679a9799a951b"><td class="memItemLeft">typedef struct Celula&#160;</td><td class="memItemRight"><a class="el" href="#a75d68084b7d7b8955a9679a9799a951b">Celula</a></td></tr>
+<tr class="memitem:ae3d75d97a2ad3fbc90e95eae9a82fe83" id="r_ae3d75d97a2ad3fbc90e95eae9a82fe83"><td class="memItemLeft">typedef struct Fila&#160;</td><td class="memItemRight"><a class="el" href="#ae3d75d97a2ad3fbc90e95eae9a82fe83">Fila</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a339e41a1012ff6359f383a6658be681a" id="r_a339e41a1012ff6359f383a6658be681a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a339e41a1012ff6359f383a6658be681a">inicializaFila</a> (<a class="el" href="struct_fila.html">Fila</a> *fila)</td></tr>
+<tr class="memdesc:a339e41a1012ff6359f383a6658be681a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa a <a class="el" href="struct_fila.html">Fila</a> como vazia, alocando memória para a primeira célula e configurando os ponteiros adequadamente.  <br /></td></tr>
+<tr class="memitem:aa6f1ab696b3a81cd26b2a958faf71798" id="r_aa6f1ab696b3a81cd26b2a958faf71798"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa6f1ab696b3a81cd26b2a958faf71798">filaEVazia</a> (<a class="el" href="struct_fila.html">Fila</a> fila)</td></tr>
+<tr class="memdesc:aa6f1ab696b3a81cd26b2a958faf71798"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se a fila está vazia.  <br /></td></tr>
+<tr class="memitem:a561cea99cae64b4201f62d6388d6f183" id="r_a561cea99cae64b4201f62d6388d6f183"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a561cea99cae64b4201f62d6388d6f183">enfileiraItem</a> (<a class="el" href="struct_item.html">Item</a> item, <a class="el" href="struct_fila.html">Fila</a> *fila)</td></tr>
+<tr class="memdesc:a561cea99cae64b4201f62d6388d6f183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adiciona um item no final da fila.  <br /></td></tr>
+<tr class="memitem:ab16015890e220afcbe306e1f8bbd78c9" id="r_ab16015890e220afcbe306e1f8bbd78c9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab16015890e220afcbe306e1f8bbd78c9">desenfileiraItem</a> (<a class="el" href="struct_item.html">Item</a> *item, <a class="el" href="struct_fila.html">Fila</a> *fila)</td></tr>
+<tr class="memdesc:ab16015890e220afcbe306e1f8bbd78c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove um item do início da fila.  <br /></td></tr>
+<tr class="memitem:a3344a0177972dce0d640323d9c4eee5a" id="r_a3344a0177972dce0d640323d9c4eee5a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3344a0177972dce0d640323d9c4eee5a">imprimeFila</a> (<a class="el" href="struct_fila.html">Fila</a> fila)</td></tr>
+<tr class="memdesc:a3344a0177972dce0d640323d9c4eee5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime a fila no terminal.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentação das macros</h2>
+<a id="aaaee4501b1d80c4bca560954aa0f87b0" name="aaaee4501b1d80c4bca560954aa0f87b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaee4501b1d80c4bca560954aa0f87b0">&#9670;&#160;</a></span>MAXIMO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MAXIMO&#160;&#160;&#160;10</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Documentação dos tipos</h2>
+<a id="a477a3732d98fdd79420cce7c73a78945" name="a477a3732d98fdd79420cce7c73a78945"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a477a3732d98fdd79420cce7c73a78945">&#9670;&#160;</a></span>Apontador</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="struct_celula.html">Celula</a>* <a class="el" href="#a477a3732d98fdd79420cce7c73a78945">Apontador</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a75d68084b7d7b8955a9679a9799a951b" name="a75d68084b7d7b8955a9679a9799a951b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75d68084b7d7b8955a9679a9799a951b">&#9670;&#160;</a></span>Celula</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct Celula Celula</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae3d75d97a2ad3fbc90e95eae9a82fe83" name="ae3d75d97a2ad3fbc90e95eae9a82fe83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3d75d97a2ad3fbc90e95eae9a82fe83">&#9670;&#160;</a></span>Fila</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct Fila Fila</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="ab16015890e220afcbe306e1f8bbd78c9" name="ab16015890e220afcbe306e1f8bbd78c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab16015890e220afcbe306e1f8bbd78c9">&#9670;&#160;</a></span>desenfileiraItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void desenfileiraItem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_item.html">Item</a> *</td>          <td class="paramname"><span class="paramname"><em>item</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_fila.html">Fila</a> *</td>          <td class="paramname"><span class="paramname"><em>fila</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove um item do início da fila. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">item</td><td>Ponteiro para onde o item removido será copiado </td></tr>
+    <tr><td class="paramname">fila</td><td>Ponteiro para a fila da qual o item será removido </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a561cea99cae64b4201f62d6388d6f183" name="a561cea99cae64b4201f62d6388d6f183"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a561cea99cae64b4201f62d6388d6f183">&#9670;&#160;</a></span>enfileiraItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void enfileiraItem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_item.html">Item</a></td>          <td class="paramname"><span class="paramname"><em>item</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_fila.html">Fila</a> *</td>          <td class="paramname"><span class="paramname"><em>fila</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adiciona um item no final da fila. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">item</td><td>item que será inserido </td></tr>
+    <tr><td class="paramname">fila</td><td>Ponteiro para a fila onde o item será inserido </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa6f1ab696b3a81cd26b2a958faf71798" name="aa6f1ab696b3a81cd26b2a958faf71798"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6f1ab696b3a81cd26b2a958faf71798">&#9670;&#160;</a></span>filaEVazia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int filaEVazia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_fila.html">Fila</a></td>          <td class="paramname"><span class="paramname"><em>fila</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se a fila está vazia. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fila</td><td>A fila a ser verificada </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se a fila estiver vazia, 0 caso contrário </dd></dl>
+
+</div>
+</div>
+<a id="a3344a0177972dce0d640323d9c4eee5a" name="a3344a0177972dce0d640323d9c4eee5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3344a0177972dce0d640323d9c4eee5a">&#9670;&#160;</a></span>imprimeFila()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void imprimeFila </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_fila.html">Fila</a></td>          <td class="paramname"><span class="paramname"><em>fila</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime a fila no terminal. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fila</td><td><a class="el" href="struct_fila.html">Fila</a> que será imprimida </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a339e41a1012ff6359f383a6658be681a" name="a339e41a1012ff6359f383a6658be681a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a339e41a1012ff6359f383a6658be681a">&#9670;&#160;</a></span>inicializaFila()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void inicializaFila </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_fila.html">Fila</a> *</td>          <td class="paramname"><span class="paramname"><em>fila</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa a <a class="el" href="struct_fila.html">Fila</a> como vazia, alocando memória para a primeira célula e configurando os ponteiros adequadamente. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fila</td><td>Ponteiro para a fila que será inicializada </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_76fd78158aaf5d54dae9d6e6723f3300.html">aeds-I</a></li><li class="navelem"><a href="dir_6d385a4165bea3ae1b68c4090a02dc23.html">estruturas-de-dados</a></li><li class="navelem"><a href="dir_6deb5e331deeec8bce859f5762d5eb0e.html">fila</a></li><li class="navelem"><a href="fila_8h.html">fila.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
