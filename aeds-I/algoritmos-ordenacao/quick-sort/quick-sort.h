@@ -2,8 +2,8 @@
 #include <stdlib.h>
 #include "../../item.h"
 
-#ifndef SELECT_SORT_H
-#define SELECT_SORT_H
+#ifndef QUICK_SORT_H
+#define QUICK_SORT_H
 
 #define TAMANHO_VETOR 20 // Tamanho do vetor a ser ordenado
 
