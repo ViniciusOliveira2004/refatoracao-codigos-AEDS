@@ -10,9 +10,14 @@
 #define TAMANHO_CHAVE 7 // Tamanho máximo da chave
 #define TAMANHO_ALFABETO 256 // Número de caracteres distintos possíveis (256 = ASCII completo)
 
-typedef char Chave[TAMANHO_CHAVE]; // Tipo de dado para a chave
-typedef unsigned int Pesos[TAMANHO_CHAVE][TAMANHO_ALFABETO]; // Tipo de dado para os pesos, que é uma matriz de inteiros
-typedef unsigned int Indice; // Tipo de dado para o índice da tabela hash
+// Tipo de dado para os pesos, que é uma matriz de inteiros
+typedef unsigned int Pesos[TAMANHO_CHAVE][TAMANHO_ALFABETO]; 
+
+// Tipo de dado para o índice da tabela hash
+typedef unsigned int Indice;
+
+// Tipo de dado para a chave
+typedef char Chave[TAMANHO_CHAVE]; 
 
 // Tipo de dado para o índice da tabela hash
 typedef struct Registro {

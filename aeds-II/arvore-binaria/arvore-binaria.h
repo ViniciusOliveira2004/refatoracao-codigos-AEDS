@@ -5,15 +5,9 @@
 #ifndef ARVORE_BINARIA_H
 #define ARVORE_BINARIA_H
 
+#include "../registro.h"
+
 #define TAMANHO_VETOR 10 // Tanho do vetor utilizado nos testes da árvore binária
-
-// Tipo de dados para a chave
-typedef long Chave;
-
-// Tipo de dados para um registro na árvore
-typedef struct Registro {
-  Chave chave;
-} Registro;
 
 // Tipo de dados para um ponteiro para um nó da árvore
 typedef struct No * Apontador;

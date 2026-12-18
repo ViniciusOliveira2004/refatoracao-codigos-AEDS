@@ -5,15 +5,11 @@
 #ifndef ARVORE_SBB_H
 #define ARVORE_SBB_H
 
+#include "../registro.h"
+
 #define TRUE 1
 #define FALSE 0
 #define MAXIMO_ITEMS 10 // Numero máximo de itens que podem ser inseridos na árvore SBB
-
-typedef int Chave; // Tipo de dado para a chave
-
-typedef struct Registro {
-  Chave chave;
-} Registro; // Tipo de dado para um registro na árvore SBB
 
 typedef enum {
   Vertical,
