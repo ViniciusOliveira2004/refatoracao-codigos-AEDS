@@ -1,14 +1,12 @@
-#include <stdlib.h> 
-#include <stdio.h> 
+#include <stdlib.h>
+#include <stdio.h>
 #include <sys/time.h>
+#include "../registro.h"
 
 #ifndef ARVORE_PATRICIA_H
 #define ARVORE_PATRICIA_H
 
 #define TAMANHO_CHAVE 8 // Define o número de bits máximo que a chave pode conter
-
-// Valor que será armazenado nos nós externos da árvore
-typedef unsigned char Chave; 
 
 // Índice dos nós internos da árvore
 typedef unsigned char Indice;

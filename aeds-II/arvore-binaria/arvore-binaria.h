@@ -1,11 +1,10 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <sys/time.h>
+#include "../registro.h"
 
 #ifndef ARVORE_BINARIA_H
 #define ARVORE_BINARIA_H
-
-#include "../registro.h"
 
 #define TAMANHO_VETOR 10 // Tanho do vetor utilizado nos testes da árvore binária
 

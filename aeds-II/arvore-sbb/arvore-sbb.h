@@ -1,11 +1,10 @@
-#include <sys/time.h>
 #include <stdlib.h>
 #include <stdio.h>
+#include <sys/time.h>
+#include "../registro.h"
 
 #ifndef ARVORE_SBB_H
 #define ARVORE_SBB_H
-
-#include "../registro.h"
 
 #define TRUE 1
 #define FALSE 0
